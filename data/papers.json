@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:39:17.894Z",
+  "generatedAt": "2026-11-30T17:34:18.696Z",
   "totalPapers": 30,
   "papers": [
     {
@@ -23,7 +23,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:38:56.488Z"
+      "fetchedAt": "2026-11-30T17:33:56.743Z"
     },
     {
       "pmid": "43102672",
@@ -46,7 +46,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:11.810Z"
+      "fetchedAt": "2026-11-30T17:34:12.521Z"
     },
     {
       "pmid": "43085938",
@@ -69,7 +69,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:06.271Z"
+      "fetchedAt": "2026-11-30T17:34:07.379Z"
     },
     {
       "pmid": "43071266",
@@ -92,7 +92,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:14.991Z"
+      "fetchedAt": "2026-11-30T17:34:15.751Z"
     },
     {
       "pmid": "43093123",
@@ -115,7 +115,30 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:38:57.765Z"
+      "fetchedAt": "2026-11-30T17:33:58.054Z"
+    },
+    {
+      "pmid": "43111008",
+      "title": "Targeted sequencing of formalin-fixed paraffin-embedded tissue improves mycobacterial detection and may reduce unnecessary anti-tuberculosis treatment in granulomatous inflammation.",
+      "abstract": "Microbiological confirmation is often unavailable when granulomatous lesions are surgically resected for suspected malignancy, leaving formalin-fixed paraffin-embedded (FFPE) tissue as the only specimen. In this setting, the limited sensitivity of conventional methods frequently leads to diagnostic uncertainty, resulting in delayed treatment of tuberculosis (TB) or unnecessary empiric anti-TB therapy in non-TB cases. Targeted next-generation sequencing (tNGS), a probe-based hybridization capture approach, enables detection of mycobacterial species from degraded DNA, but its clinical utility in FFPE-based granulomatous inflammation remains unclear. We conducted a retrospective observational study at a tertiary referral center between 2020 and 2024. Of 1482 granulomatous cases screened, 402 met predefined criteria. A subset of 114 cases, including microbiologically confirmed (reference-positive) cases and exploratory cases with negative conventional microbiology, underwent tNGS. We evaluated its analytical performance, diagnostic reclassification, estimated clinical impact using weighted analysis and a simulated diagnostic workflow. tNGS demonstrated primary sensitivity and analytical specificity of 96.7 % for mycobacterial detection, reaching 100 % sensitivity after resolving two AFS-positive reference cases reclassified as Bartonella henselae infection. Among cases with negative conventional microbiology, tNGS detected mycobacterial DNA in 50 %. Weighted analysis estimated additional TB detection in 7.3 % of patients and potential discontinuation of non-indicated empiric anti-TB therapy in 19.9 %. In a model-based, simulated diagnostic workflow, tNGS was estimated to shorten time to appropriate TB therapy by 91.5 days and reduce unnecessary anti-TB drug exposure by 41.9 days. The weighted proportion of clinically significant adverse events among patients receiving non-indicated therapy was 25.2 %. tNGS applied to FFPE tissue increases mycobacterial detection and enables clinically relevant diagnostic reclassification, with the potential to support earlier and more precise management of mycobacterial infection.",
+      "authors": [
+        "Yuan CT",
+        "Wang JT",
+        "Wang JY"
+      ],
+      "journal": "Journal of infection and public health",
+      "publicationDate": "Nov 20, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43111008/",
+      "pathogen": "bartonella",
+      "pathogenColor": "#db2777",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-11-30T17:34:04.108Z"
     },
     {
       "pmid": "43063209",
@@ -138,7 +161,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:08.208Z"
+      "fetchedAt": "2026-11-30T17:34:08.684Z"
     },
     {
       "pmid": "43063209",
@@ -161,7 +184,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:16.259Z"
+      "fetchedAt": "2026-11-30T17:34:17.050Z"
     },
     {
       "pmid": "43052621",
@@ -184,7 +207,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:08.840Z"
+      "fetchedAt": "2026-11-30T17:34:09.349Z"
     },
     {
       "pmid": "43049102",
@@ -206,7 +229,7 @@
         "limitations": "AI summary unavailable.",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:38:59.532Z"
+      "fetchedAt": "2026-11-30T17:33:59.858Z"
     },
     {
       "pmid": "43048867",
@@ -229,7 +252,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:00.197Z"
+      "fetchedAt": "2026-11-30T17:34:00.515Z"
     },
     {
       "pmid": "43051342",
@@ -252,7 +275,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:16.894Z"
+      "fetchedAt": "2026-11-30T17:34:17.695Z"
     },
     {
       "pmid": "43046274",
@@ -275,7 +298,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:09.476Z"
+      "fetchedAt": "2026-11-30T17:34:10.010Z"
     },
     {
       "pmid": "43093111",
@@ -298,7 +321,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:13.089Z"
+      "fetchedAt": "2026-11-30T17:34:13.811Z"
     },
     {
       "pmid": "43063573",
@@ -321,7 +344,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:15.627Z"
+      "fetchedAt": "2026-11-30T17:34:16.398Z"
     },
     {
       "pmid": "43039695",
@@ -343,7 +366,7 @@
         "limitations": "AI summary unavailable.",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:01.336Z"
+      "fetchedAt": "2026-11-30T17:34:01.703Z"
     },
     {
       "pmid": "43038216",
@@ -366,7 +389,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:01.978Z"
+      "fetchedAt": "2026-11-30T17:34:02.358Z"
     },
     {
       "pmid": "43105094",
@@ -389,7 +412,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:38:57.126Z"
+      "fetchedAt": "2026-11-30T17:33:57.400Z"
     },
     {
       "pmid": "43080328",
@@ -412,7 +435,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:38:58.398Z"
+      "fetchedAt": "2026-11-30T17:33:58.703Z"
     },
     {
       "pmid": "43048103",
@@ -434,7 +457,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:00.835Z"
+      "fetchedAt": "2026-11-30T17:34:01.204Z"
     },
     {
       "pmid": "43081211",
@@ -457,7 +480,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:13.725Z"
+      "fetchedAt": "2026-11-30T17:34:14.453Z"
     },
     {
       "pmid": "43107446",
@@ -480,7 +503,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:11.175Z"
+      "fetchedAt": "2026-11-30T17:34:11.877Z"
     },
     {
       "pmid": "43093942",
@@ -503,7 +526,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:04.985Z"
+      "fetchedAt": "2026-11-30T17:34:06.100Z"
     },
     {
       "pmid": "43093942",
@@ -526,7 +549,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:12.460Z"
+      "fetchedAt": "2026-11-30T17:34:13.168Z"
     },
     {
       "pmid": "43090472",
@@ -549,7 +572,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:05.635Z"
+      "fetchedAt": "2026-11-30T17:34:06.751Z"
     },
     {
       "pmid": "43073031",
@@ -572,7 +595,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:38:59.032Z"
+      "fetchedAt": "2026-11-30T17:33:59.358Z"
     },
     {
       "pmid": "43081179",
@@ -595,7 +618,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:14.356Z"
+      "fetchedAt": "2026-11-30T17:34:15.112Z"
     },
     {
       "pmid": "43106849",
@@ -618,7 +641,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:03.715Z"
+      "fetchedAt": "2026-11-30T17:34:04.782Z"
     },
     {
       "pmid": "43099610",
@@ -641,7 +664,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:04.352Z"
+      "fetchedAt": "2026-11-30T17:34:05.429Z"
     },
     {
       "pmid": "43079687",
@@ -664,30 +687,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-11-29T14:39:06.903Z"
-    },
-    {
-      "pmid": "43073781",
-      "title": "Opportunistic infections mimicking post-transplant lymphoproliferative disorder in transplant recipients: a scoping review of reported cases.",
-      "abstract": "Post-transplant lymphoproliferative disorder (PTLD) is a serious complication of solid organ and hematopoietic stem cell transplantation. Opportunistic infections may closely resemble PTLD clinically, radiologically, or histopathologically, creating a diagnostic uncertainty potentially leading to inappropriate clinical management. This scoping review synthesizes published cases of opportunistic infections initially suspected to represent PTLD to characterize their presentation, diagnostic pitfalls, and clinical outcomes. Following PRISMA-ScR guidelines, we searched PubMed, PubMed Central, and EMBASE through September 30, 2025, for reports of opportunistic infections initially suspected as PTLD in transplant recipients. Data on patient demographics, transplant characteristics, pathogens, clinical presentation, diagnostic evaluation, management, and outcomes were extracted and summarized descriptively. Thirty-five studies reporting 37 individual cases met the inclusion criteria. Most patients were solid organ transplant recipients (97%), with kidney transplantation predominating. The median age of patients was 44.5 years, and the median interval from transplantation to clinical presentation was 48 months. Bacterial infections were the most common (51%), led by Bartonella henselae, followed by fungal (27%), parasitic (14%), and viral (8%) infections. Radiological mimicry was the predominant mechanism leading to suspicion of PTLD, whereas histopathological examination ultimately established the correct diagnosis in most cases. Tissue biopsy, combined with pathogen-specific microbiological or molecular testing, was central for the diagnosis. Diagnostic delays resulted in inappropriate PTLD-directed therapy in several patients and were associated with severe complications, including graft dysfunction and death. Opportunistic infections represent important mimics of PTLD across a broad range of pathogens and organ systems. Because imaging findings and EBV-associated laboratory abnormalities lack specificity, early tissue diagnosis integrated with microbiological and molecular investigations is essential before initiating PTLD-directed therapy. Greater awareness of these infectious mimics may reduce diagnostic error, preserve graft function and improve outcomes in transplant recipients. Not applicable.",
-      "authors": [
-        "Fathi H",
-        "Saadat SH",
-        "Javanbakht M"
-      ],
-      "journal": "BMC infectious diseases",
-      "publicationDate": "Aug 31, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43073781/",
-      "pathogen": "bartonella",
-      "pathogenColor": "#db2777",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-11-29T14:39:07.549Z"
+      "fetchedAt": "2026-11-30T17:34:08.036Z"
     }
   ]
 }
