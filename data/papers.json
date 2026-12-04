@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:44:54.317Z",
+  "generatedAt": "2026-12-04T06:27:30.937Z",
   "totalPapers": 30,
   "papers": [
     {
@@ -23,7 +23,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:48.837Z"
+      "fetchedAt": "2026-12-04T06:27:24.749Z"
     },
     {
       "pmid": "43116640",
@@ -46,30 +46,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:41.587Z"
-    },
-    {
-      "pmid": "43106014",
-      "title": "Untitled",
-      "abstract": "Borrelia burgdorferi (Bb), the causative agent of Lyme disease, is known for its remarkable ability to persist within mammalian hosts. The dynamic host-pathogen interaction induces acute inflammation and durable changes in host immunity. Here, we show that Bb infection leads to persistent transcriptional reprogramming in the bone marrow, characterized by early induction of interferon-stimulated genes accompanied by suppression of other classical proinflammatory pathways. Functionally, bone marrow-derived macrophages (BMDMs) from Bb-infected mice exhibit reduced proinflammatory cytokine production upon secondary ex vivo Bb stimulation, suggesting a dampened inflammatory imprinting of the myeloid lineage. This suppressed inflammatory state is rooted in a remodeled chromatin landscape, characterized by reduced accessibility of proinflammatory transcription factor motifs. Interestingly, antibiotic treatment restores certain proinflammatory transcripts in the bone marrow, while proinflammatory cytokine production by BMDMs exhibits varying levels of restoration over time. Our findings reveal a prolonged form of innate immune memory imprinted by Bb infection.",
-      "authors": [
-        "Zhong Y",
-        "Astley EL",
-        "Chen E"
-      ],
-      "journal": "iScience",
-      "publicationDate": "Dec 22, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43106014/",
-      "pathogen": "lyme",
-      "pathogenColor": "#059669",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-03T05:44:39.395Z"
+      "fetchedAt": "2026-12-04T06:27:16.887Z"
     },
     {
       "pmid": "43113339",
@@ -92,7 +69,53 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:38.275Z"
+      "fetchedAt": "2026-12-04T06:27:13.719Z"
+    },
+    {
+      "pmid": "43129812",
+      "title": "Post-cardiac injury syndrome presenting as fever of unknown origin following transcatheter aortic valve implantation: a case report.",
+      "abstract": "Post-cardiac injury syndrome (PCIS) is an inflammatory condition that may develop after cardiac procedures. Fever-dominant presentations without pericarditic chest pain are uncommon and may delay diagnosis. A 66-year-old man developed persistent fever up to 39.5&#xb0;C &#x223c;2 months after transcatheter aortic valve implantation (TAVI). C-reactive protein was 151&#x2005;mg/l, while serial procalcitonin measurements were negative. Blood cultures obtained before antibiotics and investigations for Bartonella and Brucella were negative. Computed tomography revealed splenic collections; aspiration yielded old blood with negative cultures, supporting the interpretation of sterile splenic haematomas. Transoesophageal echocardiography showed a normally functioning prosthesis without vegetations and a small circumferential pericardial effusion. Cardiac magnetic resonance (CMR) imaging demonstrated pericardial late gadolinium enhancement (LGE), supporting active pericardial inflammation. FDG-PET/CT was unavailable. Prednisone and colchicine were initiated, with resolution of fever within 48&#x2005;h and normalization of inflammatory markers within 1 week. PCIS should be considered after TAVI in patients with unexplained fever, even without chest pain. Cardiac magnetic resonance can support the diagnosis, while infective endocarditis must be carefully evaluated.",
+      "authors": [
+        "Doudein M",
+        "Shihab M",
+        "Al-Jazzar S"
+      ],
+      "journal": "European heart journal. Case reports",
+      "publicationDate": "Dec 14, 2026",
+      "articleType": "Case Reports",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43129812/",
+      "pathogen": "bartonella",
+      "pathogenColor": "#db2777",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-04T06:27:16.230Z"
+    },
+    {
+      "pmid": "43130666",
+      "title": "[Lyme disease in the head and neck region].",
+      "abstract": "Lyme disease is a&#xa0;tick-borne infectious disease with variable clinical presentations. In the head and neck region, symptoms mainly occur as neuroborreliosis, with facial palsy being the most common clinical presentation. Clinical clues, such as occurrence in summer, bilateral facial palsy, or accompanying headaches suggest a&#xa0;Borrelia-associated etiology. The differential diagnosis includes idiopathic facial palsy, Ramsay Hunt syndrome, and neoplastic causes. Diagnosis is based on clinical findings; two-step serological testing; and, if necessary, cerebrospinal fluid analysis. Treatment is antibiotic and generally results in a&#xa0;favorable prognosis. Die Lyme-Borreliose ist eine durch Zecken &#xfc;bertragene Infektionskrankheit mit vielf&#xe4;ltigen klinischen Manifestationen. Im Kopf-Hals-Bereich treten Symptome &#xfc;berwiegend als Neuroborreliose auf, wobei die Fazialisparese die h&#xe4;ufigste Manifestation darstellt. Klinische Konstellationen wie Auftreten in den Sommermonaten, bilaterale Fazialisparesen oder begleitende Kopfschmerzen sprechen f&#xfc;r eine borrelienassoziierte Genese. Die Differenzialdiagnose umfasst insbesondere die idiopathische Fazialisparese, das Ramsay-Hunt-Syndrom sowie tumor&#xf6;se Ursachen. Die Diagnostik basiert auf der Klinik, serologischer Zweistufendiagnostik und ggf. Liquoruntersuchung. Die Therapie erfolgt antibiotisch und mit einer meist guten Prognose.",
+      "authors": [
+        "Stadelhofer de Moraes P",
+        "Hofauer B",
+        "Steinbichler TB"
+      ],
+      "journal": "HNO",
+      "publicationDate": "Dec 03, 2026",
+      "articleType": "English Abstract",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43130666/",
+      "pathogen": "lyme",
+      "pathogenColor": "#059669",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-04T06:27:08.500Z"
     },
     {
       "pmid": "43125871",
@@ -115,7 +138,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:34.877Z"
+      "fetchedAt": "2026-12-04T06:27:09.814Z"
     },
     {
       "pmid": "43125559",
@@ -138,7 +161,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:35.439Z"
+      "fetchedAt": "2026-12-04T06:27:10.462Z"
     },
     {
       "pmid": "43123016",
@@ -161,7 +184,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:36.563Z"
+      "fetchedAt": "2026-12-04T06:27:11.743Z"
     },
     {
       "pmid": "43122806",
@@ -183,7 +206,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:37.121Z"
+      "fetchedAt": "2026-12-04T06:27:12.400Z"
     },
     {
       "pmid": "43122800",
@@ -205,7 +228,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:37.697Z"
+      "fetchedAt": "2026-12-04T06:27:13.057Z"
     },
     {
       "pmid": "43125854",
@@ -228,7 +251,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:48.281Z"
+      "fetchedAt": "2026-12-04T06:27:24.113Z"
     },
     {
       "pmid": "43118492",
@@ -251,7 +274,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:49.395Z"
+      "fetchedAt": "2026-12-04T06:27:25.402Z"
     },
     {
       "pmid": "43102672",
@@ -274,7 +297,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:50.511Z"
+      "fetchedAt": "2026-12-04T06:27:26.702Z"
     },
     {
       "pmid": "43085938",
@@ -297,7 +320,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:44.941Z"
+      "fetchedAt": "2026-12-04T06:27:20.795Z"
     },
     {
       "pmid": "43071266",
@@ -320,7 +343,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:53.317Z"
+      "fetchedAt": "2026-12-04T06:27:29.937Z"
     },
     {
       "pmid": "43111008",
@@ -343,7 +366,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:42.151Z"
+      "fetchedAt": "2026-12-04T06:27:17.528Z"
     },
     {
       "pmid": "43063209",
@@ -366,7 +389,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:45.500Z"
+      "fetchedAt": "2026-12-04T06:27:21.441Z"
     },
     {
       "pmid": "43052621",
@@ -389,30 +412,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:46.133Z"
-    },
-    {
-      "pmid": "43046274",
-      "title": "Current Status and Epidemiologic Perspectives on Mite-, Flea-, and Louse-Borne Diseases in Korea.",
-      "abstract": "This narrative review summarizes the epidemiology and public health relevance of mite-, flea-, and louse-borne infections in Korea. We combined English- and Korean-language literature with national surveillance data. Annual and monthly notifications of scrub typhus and murine typhus were summarized for 2001-2024, and mean annual regional incidence was assessed for 2015-2024 using population statistics. National surveillance recorded 149,303 scrub typhus cases and 660 murine typhus cases during 2001-2024. Scrub typhus showed a pronounced autumn peak and higher incidence in southern and southwestern regions. Murine typhus showed a recent increase in annual case notifications, reaching 60 cases in 2024, with heterogeneous regional patterns. Bartonella henselae infection has been documented in Korea, but its burden remains uncertain. Epidemic typhus and louse-borne relapsing fever have not been officially reported for several decades, although reemergence in vulnerable populations remains possible. Mite-, flea-, and louse-borne infections remain neglected components of the febrile illness landscape in Korea. Improved diagnostic awareness, strengthened surveillance, and continued collaboration are needed to better define their burden and to detect potential reemergence.",
-      "authors": [
-        "Im JH",
-        "Lee SJ",
-        "Baek JH"
-      ],
-      "journal": "Vector borne and zoonotic diseases (Larchmont, N.Y.)",
-      "publicationDate": "Nov 17, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43046274/",
-      "pathogen": "bartonella",
-      "pathogenColor": "#db2777",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-03T05:44:46.697Z"
+      "fetchedAt": "2026-12-04T06:27:22.106Z"
     },
     {
       "pmid": "43093111",
@@ -435,7 +435,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:51.645Z"
+      "fetchedAt": "2026-12-04T06:27:28.001Z"
     },
     {
       "pmid": "43124274",
@@ -458,30 +458,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:36.000Z"
-    },
-    {
-      "pmid": "43105094",
-      "title": "Differential early humoral immune response in Lyme disease patients with chronic sequelae.",
-      "abstract": "Post-treatment Lyme disease syndrome (PTLDS) is a chronic illness that lacks validated biomarkers and is thought to be associated with the development of autoimmunity after the initial acute infection. High patient heterogeneity and potentially broad alterations in immune response in PTLDS represent a fundamental challenge and highlight the need for wide and unbiased interrogation of the immune response. High-dimensional antibody-binding platforms can pro le host humoral response beyond prede ned diagnostic antigens by measuring binding to large random peptide libraries and then projecting sequence-binding relationships onto microbial and human proteomes to infer immunogenic targets. We applied this approach to longitudinal sera from patients with early Lyme disease, categorized as return to health (RTH), mild post-treatment Lyme disease syndrome (mPTLDS), or severe PTLDS (sPTLDS) following standard antibiotic therapy. Samples collected at diagnosis of erythema migrans (EM), at the end of 3 weeks of antibiotic treatment, and 6 and 12 months post-treatment were analyzed in two complementary ways: global binding to the random peptide library, which is not assigned to a specific antigen, and target-projected, computationally inferred binding to B. burgdorferi and human protein sequences. The three groups of patients differed in directly observed baseline global binding distributions and longitudinal kinetic clusters, and the downstream sequence projection analysis nominated cohort-associated B. burgdorferi protein families and candidate human protein sequence matches. The findings of this study suggest that PTLDS is associated with altered organization and persistence of antibody binding patterns, with target projection results providing hypotheses about possible antigen-family and host-protein associations. The results support broad antibody-repertoire pro ling as a framework for studying PTLDS and related post-acute infection syndromes.",
-      "authors": [
-        "Zhang T",
-        "Rebman AW",
-        "Baumgarth N"
-      ],
-      "journal": "Frontiers in immunology",
-      "publicationDate": "11 13, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43105094/",
-      "pathogen": "lyme",
-      "pathogenColor": "#059669",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-03T05:44:39.955Z"
+      "fetchedAt": "2026-12-04T06:27:11.097Z"
     },
     {
       "pmid": "43112313",
@@ -504,7 +481,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:38.833Z"
+      "fetchedAt": "2026-12-04T06:27:14.369Z"
     },
     {
       "pmid": "43081211",
@@ -527,7 +504,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:52.204Z"
+      "fetchedAt": "2026-12-04T06:27:28.655Z"
     },
     {
       "pmid": "43107446",
@@ -550,7 +527,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:49.955Z"
+      "fetchedAt": "2026-12-04T06:27:26.059Z"
     },
     {
       "pmid": "43093942",
@@ -573,7 +550,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:43.823Z"
+      "fetchedAt": "2026-12-04T06:27:19.493Z"
     },
     {
       "pmid": "43093942",
@@ -596,7 +573,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:51.088Z"
+      "fetchedAt": "2026-12-04T06:27:27.351Z"
     },
     {
       "pmid": "43090472",
@@ -619,7 +596,30 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:44.383Z"
+      "fetchedAt": "2026-12-04T06:27:20.142Z"
+    },
+    {
+      "pmid": "43127486",
+      "title": "Epidemiology and temporal trends of gastrointestinal parasites and vector-borne pathogens in golden retriever dogs: an eight-year cohort study.",
+      "abstract": "Longitudinal studies evaluating gastrointestinal parasites and vector-borne pathogens in companion dogs are relatively uncommon despite their importance for animal health, veterinary public health, and One Health surveillance. This study investigated the cumulative occurrence, incidence rates, and temporal trends of gastrointestinal parasites and vector-borne pathogens among Golden Retrievers enrolled in the Golden Retriever Lifetime Study (GRLS). A retrospective longitudinal analysis was conducted using publicly available GRLS data collected across eight annual study years (study years 0-7). Following data cleaning and consolidation of duplicate dog-year observations, the final analytical dataset comprised 24,352 unique dog-year observations from 3,044 dogs. Cumulative occurrence and incidence rates per 1,000 dog-years at risk were estimated. Temporal trends were assessed using Mann-Kendall trend tests and Sen's slope estimation. Logistic regression and generalized estimating equation (GEE) models were performed as complementary analyses. Giardia demonstrated the highest cumulative occurrence (9.10%), followed by roundworms (8.21%), coccidia (5.45%), and Lyme disease (4.73%). Lyme disease exhibited the highest incidence rate (4.22 cases per 1,000 dog-years), followed by Giardia (3.31), Anaplasma spp. (3.09), and hookworms (2.97). Significant increasing temporal trends were identified for Giardia, roundworms, Lyme disease, Anaplasma spp. coccidia, hookworms, Ehrlichia. spp., Eimeria, Rocky Mountain spotted fever (RMSF), tapeworms, whipworms, and leptospirosis (all p&#x2009;<&#x2009;0.05). Sensitivity analyses yielded findings consistent with the primary analyses. Multiple pathogens showed increasing detection frequencies during the follow-up period; however, we cannot attribute these increases to genuine epidemiological changes versus aging cohort effects, testing practice changes, or other unmeasured factors. These findings highlight the need for multivariate analyses incorporating demographic and environmental covariates to clarify mechanism.",
+      "authors": [
+        "Idris I",
+        "Awosile B",
+        "Oladoye M"
+      ],
+      "journal": "BMC veterinary research",
+      "publicationDate": "Sep 14, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43127486/",
+      "pathogen": "lyme",
+      "pathogenColor": "#059669",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-04T06:27:09.154Z"
     },
     {
       "pmid": "43081179",
@@ -642,7 +642,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:52.762Z"
+      "fetchedAt": "2026-12-04T06:27:29.289Z"
     },
     {
       "pmid": "43106849",
@@ -665,7 +665,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:42.709Z"
+      "fetchedAt": "2026-12-04T06:27:18.178Z"
     },
     {
       "pmid": "43099610",
@@ -688,7 +688,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-03T05:44:43.267Z"
+      "fetchedAt": "2026-12-04T06:27:18.844Z"
     }
   ]
 }
