@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:27:30.937Z",
+  "generatedAt": "2026-12-05T14:47:33.694Z",
   "totalPapers": 30,
   "papers": [
     {
@@ -23,7 +23,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:24.749Z"
+      "fetchedAt": "2026-12-05T14:47:28.385Z"
     },
     {
       "pmid": "43116640",
@@ -46,7 +46,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:16.887Z"
+      "fetchedAt": "2026-12-05T14:47:22.017Z"
     },
     {
       "pmid": "43113339",
@@ -69,7 +69,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:13.719Z"
+      "fetchedAt": "2026-12-05T14:47:17.714Z"
     },
     {
       "pmid": "43129812",
@@ -92,7 +92,30 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:16.230Z"
+      "fetchedAt": "2026-12-05T14:47:21.401Z"
+    },
+    {
+      "pmid": "43137330",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "The infectious hypothesis of Alzheimer's disease (AD) proposes that microbial pathogens may contribute to neuroinflammation and AD pathology, challenging the assumption of a sterile brain. Recent investigations of low-biomass postmortem brain tissues have reported bacterial signals in both AD and controls (e.g. Hu et. al., 2023; Emery et. al., 2022). However, findings remain inconsistent, which may be due to methodological variability, and microbial contamination. To date, the highly sensitive technique of metaproteomic profiling has not been examined as an alternate approach, and this study aims to fill this gap. Brain regions with variable AD neuropathology were profiled using high-sensitivity metaproteomics, supported by spike-in standards and limit-of-detection experiments to quantify assay sensitivity in low-biomass tissue. Standardised bioinformatic pipelines were used. Detected taxa were triaged using a categorical framework (known CNS pathogens; contaminants, beneficial/probiotic organisms; not-yet-categorised candidates) based on prior reports in the literature, enabling separation of relevant taxa from the background contamination signal. Bacterial and fungal proteins were detectable in all samples. As expected, signals were dominated by environmental and laboratory-introduced organisms (e.g. multiple Staphylococcus sp., Klebsiella sp., Salmonella sp., Bartonella sp.). At the same time, a smaller fraction comprised known neurotropic pathogens and candidate dementia-associated taxa, including meningitis agents, spirochetes, and biofilm-forming species (e.g. Treponema pallidum, Neisseria meningitidis, Haemophilus influenzae, Cryptococcus neoformans, multiple Rickettsia sp.). Importantly, many of these pathogens have been previously reported in the AD hippocampus and cingulate cortex. These results suggest that microbiome proteins can be detected in the human brain, implying that the brain is not strictly sterile and may harbour a low-biomass microbiome. Integrating high-sensitivity metaproteomics, including contamination checks, and organism-level risk categorisation, provides the methodological framework for future studies to evaluate the infection-AD hypothesis in postmortem brain tissue. Measures should be put in place to prioritise the identification of CNS-tropic and AD-linked organisms while ensuring that contamination-derived signals are identified and controlled for wherever possible.",
+      "authors": [
+        "Bhattacharya A",
+        "Shepherd C",
+        "El-Assaad F"
+      ],
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "publicationDate": "Dec 4, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43137330/",
+      "pathogen": "bartonella",
+      "pathogenColor": "#db2777",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-05T14:47:20.784Z"
     },
     {
       "pmid": "43130666",
@@ -115,7 +138,30 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:08.500Z"
+      "fetchedAt": "2026-12-05T14:47:12.735Z"
+    },
+    {
+      "pmid": "43137525",
+      "title": "Beating-Heart Transplantation With Concomitant Zone 2 Arch Replacement.",
+      "abstract": "Heart transplantation with concomitant aortic surgery is rare, especially in the setting of redo cardiac surgery. A 51-year-old male patient with a history of type A aortic dissection repaired in 2018 with aortic root replacement, mechanical aortic valve replacement, and single-vessel coronary artery bypass graft with a vein graft to the right coronary artery, who presented with declining cardiac function in the setting of recent Bartonella infection and chronic residual aortic dissection, successfully underwent beating-heart transplantation and concomitant aortic arch replacement. This case presents a unique clinical challenge and a complex decision-making process involving the management of a patient with advanced heart failure, suspected Bartonella infection, extensive surgical history, and chronic aortic dissection. Heart transplantation with total arch reconstruction in the setting of prior type A repair is feasible in appropriately selected patients.",
+      "authors": [
+        "Mensah-Mamfo M",
+        "Prabhu NK",
+        "Keita MP"
+      ],
+      "journal": "JACC. Case reports",
+      "publicationDate": "Dec 03, 2026",
+      "articleType": "Case Reports",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43137525/",
+      "pathogen": "bartonella",
+      "pathogenColor": "#db2777",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-05T14:47:19.929Z"
     },
     {
       "pmid": "43125871",
@@ -138,7 +184,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:09.814Z"
+      "fetchedAt": "2026-12-05T14:47:13.986Z"
     },
     {
       "pmid": "43125559",
@@ -161,7 +207,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:10.462Z"
+      "fetchedAt": "2026-12-05T14:47:14.606Z"
     },
     {
       "pmid": "43123016",
@@ -184,7 +230,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:11.743Z"
+      "fetchedAt": "2026-12-05T14:47:15.861Z"
     },
     {
       "pmid": "43122806",
@@ -206,7 +252,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:12.400Z"
+      "fetchedAt": "2026-12-05T14:47:16.475Z"
     },
     {
       "pmid": "43122800",
@@ -228,7 +274,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:13.057Z"
+      "fetchedAt": "2026-12-05T14:47:17.090Z"
     },
     {
       "pmid": "43125854",
@@ -251,7 +297,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:24.113Z"
+      "fetchedAt": "2026-12-05T14:47:27.766Z"
     },
     {
       "pmid": "43118492",
@@ -274,7 +320,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:25.402Z"
+      "fetchedAt": "2026-12-05T14:47:29.000Z"
     },
     {
       "pmid": "43102672",
@@ -297,7 +343,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:26.702Z"
+      "fetchedAt": "2026-12-05T14:47:30.225Z"
     },
     {
       "pmid": "43085938",
@@ -320,30 +366,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:20.795Z"
-    },
-    {
-      "pmid": "43071266",
-      "title": "Diseases causing nervous signs in cattle in South America.",
-      "abstract": "Neurological diseases in cattle are among the most important diagnostic challenges in veterinary practice and diagnostic laboratories. In South America, surveillance systems and diagnostic networks have progressively expanded the recognition of diseases causing nervous signs in cattle, yet available information remains fragmented across countries. This review integrates current knowledge on the main diseases causing nervous signs in cattle in South America, with emphasis on their clinical presentation, etiopathogenesis, pathology, and diagnostic relevance, and includes brief information on treatment, control, and prevention. For practical purposes, bovine neurologic disorders are organized according to their etiologic origin into infectious, parasitic, toxic, metabolic, neoplastic, and genetic or congenital. Among infectious conditions, rabies remains the most important viral encephalitis in the region, while bovine herpesviral meningoencephalitis, malignant catarrhal fever, listeriosis, thrombotic meningoencephalitis, and suppurative bacterial infections are also relevant differential diagnoses. Parasitic disorders such as cerebral babesiosis, Trypanosoma vivax infection, nervous coccidiosis, neosporosis, coenurosis, and amoebic meningoencephalitis are less frequent but regionally significant. Toxic and metabolic causes are highly diverse and include plant and fungal intoxications, pesticide and lead poisoning, polioencephalomalacia, hypomagnesemia, vitamin A deficiency, ketosis/fatty liver syndrome, and hypocalcemia. Less common but clinically important conditions include nervous system neoplasms and congenital or hereditary disorders. A single integrated table summarizes, for each condition, the etiologic agent, geographic distribution, affected age group and neurolocalization, main neurological syndrome, principal lesions, field diagnostic aids, samples for laboratory confirmation, laboratory diagnostic methods, and the available treatment and control measures. This review highlights the wide etiologic spectrum of bovine diseases causing nervous signs in South America and emphasizes the importance of a systematic diagnostic approach integrating epidemiology, clinical neurology, gross pathology, histopathology, and targeted ancillary tests. A better understanding of these conditions should improve differential diagnosis, therapeutic decision-making, surveillance, and preventive strategies in cattle production systems across the region.",
-      "authors": [
-        "Micheloud JF",
-        "Machado M",
-        "de Sant'Ana FJF"
-      ],
-      "journal": "Veterinary research communications",
-      "publicationDate": "Nov 23, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43071266/",
-      "pathogen": "babesia",
-      "pathogenColor": "#2563eb",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-04T06:27:29.937Z"
+      "fetchedAt": "2026-12-05T14:47:25.114Z"
     },
     {
       "pmid": "43111008",
@@ -366,7 +389,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:17.528Z"
+      "fetchedAt": "2026-12-05T14:47:22.638Z"
     },
     {
       "pmid": "43063209",
@@ -389,30 +412,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:21.441Z"
-    },
-    {
-      "pmid": "43052621",
-      "title": "Molecular evidence of vector/blood borne and hemotropic bacteria in dogs and cats from El Salvador, Central America.",
-      "abstract": "Latin America's high biodiversity, together with socioeconomic and ecological conditions, favors the persistence of vectors and vector-borne bacterial pathogens in domestic animals. Data on vector-borne pathogens in domestic dogs and cats in Central America remain limited, and reports from El Salvador are scarce. This study aimed to investigate the occurrence of Bartonella spp., Anaplasma spp., Ehrlichia spp., and hemotropic Mycoplasma spp. in domestic dogs and cats from the metropolitan area of San Salvador, El Salvador. For this purpose, blood samples were collected from 269 dogs and 59 cats in veterinary clinics. Four feline (6.78%; 95% CI: 2.67-16.18%) and one canine (0.37%; 95% CI: 0.07-2.08%) samples were positive for Bartonella spp. by a quantitative real-time TaqMan based PCR (qPCR) based on the NADH dehydrogenase gamma subunit (nuoG) gene. In a TaqMan-based multiplex qPCR targeting the gene encoding the 60-kDa heat shock protein (groEL gene), whereas 19 canine (7.06%; 95% CI: 4.57-10.77%) and our feline (6.78%; 95% CI: 2.67-16.18%) samples were positive for Ehrlichia spp., eight canine (2.97%; 95% CI: 1.51-5.76%) and one feline (1.69%; 95% CI: 0.30-9.00%) samples were positive for Anaplasma spp. Five feline (8.47%; 95% CI: 3.67-18.35%) and three canine (1.12%; 95% CI: 0.38-3.23%) samples were positive in a SYBRGreen-based qPCR targeting the 16&#xa0;S rRNA gene of hemotropic Mycoplasma spp. Sequencing and phylogenetic analyses allowed the identification of Bartonella henselae in four (one dog and three cat samples) of the five Bartonella-positive animals, and 'Candidatus Mycoplasma haemominutum' in three out of five hemoplasma-positive cats analyzed. In dogs, hemoplasma species could not be determined due to the lack of sequencing data. The Anaplasma spp. and Ehrlichia spp. positive samples did not yield amplicons in the conventional PCR assays for sequencing, precluding molecular identification at the species level. To the best of our knowledge, this is the first molecular detection of Bartonella spp. and hemoplasmas in domestic dogs and cats from El Salvador and the first molecular evidence of Anaplasma spp. and Ehrlichia spp. in domestic cats in the country.",
-      "authors": [
-        "Alab&#xed; C&#xf3;rdova AS",
-        "Rivera MHR",
-        "Calchi AC"
-      ],
-      "journal": "Veterinary research communications",
-      "publicationDate": "Nov 19, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43052621/",
-      "pathogen": "bartonella",
-      "pathogenColor": "#db2777",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-04T06:27:22.106Z"
+      "fetchedAt": "2026-12-05T14:47:25.738Z"
     },
     {
       "pmid": "43093111",
@@ -435,7 +435,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:28.001Z"
+      "fetchedAt": "2026-12-05T14:47:31.450Z"
     },
     {
       "pmid": "43124274",
@@ -458,7 +458,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:11.097Z"
+      "fetchedAt": "2026-12-05T14:47:15.247Z"
     },
     {
       "pmid": "43112313",
@@ -481,7 +481,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:14.369Z"
+      "fetchedAt": "2026-12-05T14:47:18.334Z"
     },
     {
       "pmid": "43081211",
@@ -504,7 +504,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:28.655Z"
+      "fetchedAt": "2026-12-05T14:47:32.074Z"
     },
     {
       "pmid": "43107446",
@@ -527,7 +527,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:26.059Z"
+      "fetchedAt": "2026-12-05T14:47:29.612Z"
     },
     {
       "pmid": "43093942",
@@ -550,7 +550,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:19.493Z"
+      "fetchedAt": "2026-12-05T14:47:23.871Z"
     },
     {
       "pmid": "43093942",
@@ -573,7 +573,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:27.351Z"
+      "fetchedAt": "2026-12-05T14:47:30.840Z"
     },
     {
       "pmid": "43090472",
@@ -596,7 +596,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:20.142Z"
+      "fetchedAt": "2026-12-05T14:47:24.501Z"
     },
     {
       "pmid": "43127486",
@@ -619,7 +619,30 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:09.154Z"
+      "fetchedAt": "2026-12-05T14:47:13.368Z"
+    },
+    {
+      "pmid": "43133548",
+      "title": "Detection and differentiation of Babesia banethi and Babesia vulpes in foxes and potential tick vectors by a duplex real-time PCR assay.",
+      "abstract": "The increasing interactions among wildlife, domestic animals, vectors, and humans are reshaping the epidemiology of vector-borne diseases, including babesiosis. Among piroplasmids infecting wild canids, Babesia vulpes is widely distributed in red foxes, whereas many scientific aspects of the recently described Babesia banethi (e.g., epidemiology, host range, tissue tropism, and potential tick vectors) remain poorly understood. To support future investigations on B. vulpes and B. banethi, a duplex quantitative real-time PCR (dqPCR) targeting the 18S rDNA gene was developed for their simultaneous detection and differentiation in host- and tick-derived DNA samples. The assay employed generic primers and species-specific TaqMan-MGB probes, and was validated using blood, organ, and tick-DNA samples from naturally infected red foxes, other vertebrate hosts, as well as tick species. The dqPCR showed high analytical specificity and sensitivity (i.e., up to 10&#x2070; plasmid copies/reaction), with no cross-reactivity with other haemoparasites infecting carnivores and successfully detected both Babesia spp., either individually or in simulated mixed infections. The assay also detected B. banethi DNA in an engorged Ixodes kaiseri tick and B. vulpes DNA in Haemaphysalis erinacei, supporting its applicability for vector investigations. Overall, the dqPCR assay developed represents a rapid, sensitive, and species-specific diagnostic tool for large-scale epidemiological studies, screening of candidate vertebrate hosts and tick vectors, assessment of parasite burden in tissues, and detection of mixed infections involving these Babesia species.",
+      "authors": [
+        "Carbonara M",
+        "Annoscia G",
+        "Latrofa MS"
+      ],
+      "journal": "Parasites & vectors",
+      "publicationDate": "Sep 14, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43133548/",
+      "pathogen": "babesia",
+      "pathogenColor": "#2563eb",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-05T14:47:27.142Z"
     },
     {
       "pmid": "43081179",
@@ -642,7 +665,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:29.289Z"
+      "fetchedAt": "2026-12-05T14:47:32.693Z"
     },
     {
       "pmid": "43106849",
@@ -665,30 +688,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-04T06:27:18.178Z"
-    },
-    {
-      "pmid": "43099610",
-      "title": "Prevalence of Bartonella spp., Borrelia spp., and piroplasmid in HIV-infected symptomatic individuals in Brazil: a cross-sectional study.",
-      "abstract": "Bartonella spp., Borrelia spp., and piroplasmid are increasingly recognized as vector-borne pathogens worldwide, with documented circulation in arthropod vectors and animal reservoirs in Brazil. The purpose of this study was to assess whether Bartonella exposure and/or infection were associated with specific clinical and epidemiological characteristics in HIV-infected symptomatic patients living in Brazil. The second aim was to determine if infection with a piroplasmid or Borrelia species might be detected in these patients. Epidemiological and medical history were collected for each of 75 HIV-positive participants. In a blinded manner, we assessed the presence of anti-Bartonella&#xa0;antibodies by indirect immunofluorescence assays (IFA) using B. henselae, B. koehlerae, B. quintana, and B. vinsonii berkhoffii (genotypes I and II) as antigens. A cut-off dilution of 1:64 was selected as a seroreactivity titer. We evaluated infection by amplifying Bartonella spp., Borrelia spp., and piroplasmid DNA from blood using quantitative polymerase chain reaction (qPCR) and digital PCR (dPCR). qPCR was performed before and after BAPGM (Bartonella alpha-Proteobacteria Growth Medium)-enriched blood culture for up to 28 days, and statistical analyses were conducted in an exploratory framework. Seroreactivity to at least one Bartonella antigen was found in 47/75 (62.7%) participants. The most frequent seroreactive species were B. henselae (57.3%), and B. vinsonii subsp. berkhoffii genotype II (44.0%). Bartonella seroreactivity was associated with systemic manifestations (11/47 seroreactive vs. 1/28 non-seroreactive patients; OR&#x2009;=&#x2009;8.25, 95% CI 1.00-68.2; p&#x2009;=&#x2009;0.026). All participants were negative for Bartonella and Borrelia spp. qPCR and dPCR. Two participants had a low positive partition number by piroplasmid dPCR, which was not repeatable by retesting. In this cohort of HIV-infected symptomatic patients, exposure to Bartonella species was frequent, but molecular evidence confirmed by sequence analysis of Bartonella, Borrelia, and piroplasmid infection was not found. The clinical relevance of Bartonella seroreactivity remains to be clarified.",
-      "authors": [
-        "Robveille C",
-        "Sarris AB",
-        "Breitschwerdt EB"
-      ],
-      "journal": "Parasites & vectors",
-      "publicationDate": "Sep 05, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43099610/",
-      "pathogen": "bartonella",
-      "pathogenColor": "#db2777",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-04T06:27:18.844Z"
+      "fetchedAt": "2026-12-05T14:47:23.249Z"
     }
   ]
 }
