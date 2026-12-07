@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:46:37.335Z",
+  "generatedAt": "2026-12-07T17:41:44.912Z",
   "totalPapers": 30,
   "papers": [
     {
@@ -23,7 +23,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:32.510Z"
+      "fetchedAt": "2026-12-07T17:41:40.736Z"
     },
     {
       "pmid": "43116640",
@@ -46,7 +46,30 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:25.259Z"
+      "fetchedAt": "2026-12-07T17:41:33.398Z"
+    },
+    {
+      "pmid": "43146260",
+      "title": "Untitled",
+      "abstract": "Bat flies are specialized hematophagous ectoparasites and putative vectors of bat-associated microorganisms. In the streblid genus Ascodipteron, reproductive females become subcutaneously embedded neosomes, but the microbial consequences of this transition remain unclear. We surveyed bats and bat flies at six sites in Yunnan, China, during July and August in 2024-2026. Bat flies were identified morphologically and using COI sequences, and 80 DNA samples underwent targeted screening for bacterial and protozoan taxa. Bacterial communities were compared between 21 mobile adults and 22 neosomes of Ascodipteron guoliangi using 16S rRNA gene sequencing across two batches. Of 195 bats examined, 93 were parasitized (47.7%), yielding 128 bat flies, including four identified streblid species. A. guoliangi was the dominant species, accounting for 64.1% of all flies collected. Wolbachia, Rickettsia and Bartonella were detected in 48.8%, 15.0% and 7.5% of samples, respectively. Wolbachia occurred in both forms of A. guoliangi and A. sanmingense, whereas confirmed Rickettsia and Bartonella detections were restricted to mobile adult A. guoliangi samples. Wolbachia dominated neosome bacterial profiles in both batches, accounting for 83.5-99.9% of relative abundance in Batch 1 and 96.5% to approximately 100% in Batch 2. Mobile adults had higher richness and Shannon diversity in Batch 2, but neither index differed significantly between forms in Batch 1. Form-by-batch interactions were significant for Shannon diversity and community composition, but not richness. The community difference in Batch 2 was accompanied by greater dispersion among mobile adults. These findings characterize bacterial detection patterns in Yunnan bat flies and identify Wolbachia dominance in neosomes as a consistent feature across batches, while broader differences between adult forms varied with sequencing batch.",
+      "authors": [
+        "Deng Y",
+        "Xiang R",
+        "An G"
+      ],
+      "journal": "One health (Amsterdam, Netherlands)",
+      "publicationDate": "Dec 26, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43146260/",
+      "pathogen": "bartonella",
+      "pathogenColor": "#db2777",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-07T17:41:30.887Z"
     },
     {
       "pmid": "43113339",
@@ -69,7 +92,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:21.188Z"
+      "fetchedAt": "2026-12-07T17:41:29.174Z"
     },
     {
       "pmid": "43129812",
@@ -92,7 +115,53 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:24.642Z"
+      "fetchedAt": "2026-12-07T17:41:32.762Z"
+    },
+    {
+      "pmid": "43137330",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "The infectious hypothesis of Alzheimer's disease (AD) proposes that microbial pathogens may contribute to neuroinflammation and AD pathology, challenging the assumption of a sterile brain. Recent investigations of low-biomass postmortem brain tissues have reported bacterial signals in both AD and controls (e.g. Hu et. al., 2023; Emery et. al., 2022). However, findings remain inconsistent, which may be due to methodological variability, and microbial contamination. To date, the highly sensitive technique of metaproteomic profiling has not been examined as an alternate approach, and this study aims to fill this gap. Brain regions with variable AD neuropathology were profiled using high-sensitivity metaproteomics, supported by spike-in standards and limit-of-detection experiments to quantify assay sensitivity in low-biomass tissue. Standardised bioinformatic pipelines were used. Detected taxa were triaged using a categorical framework (known CNS pathogens; contaminants, beneficial/probiotic organisms; not-yet-categorised candidates) based on prior reports in the literature, enabling separation of relevant taxa from the background contamination signal. Bacterial and fungal proteins were detectable in all samples. As expected, signals were dominated by environmental and laboratory-introduced organisms (e.g. multiple Staphylococcus sp., Klebsiella sp., Salmonella sp., Bartonella sp.). At the same time, a smaller fraction comprised known neurotropic pathogens and candidate dementia-associated taxa, including meningitis agents, spirochetes, and biofilm-forming species (e.g. Treponema pallidum, Neisseria meningitidis, Haemophilus influenzae, Cryptococcus neoformans, multiple Rickettsia sp.). Importantly, many of these pathogens have been previously reported in the AD hippocampus and cingulate cortex. These results suggest that microbiome proteins can be detected in the human brain, implying that the brain is not strictly sterile and may harbour a low-biomass microbiome. Integrating high-sensitivity metaproteomics, including contamination checks, and organism-level risk categorisation, provides the methodological framework for future studies to evaluate the infection-AD hypothesis in postmortem brain tissue. Measures should be put in place to prioritise the identification of CNS-tropic and AD-linked organisms while ensuring that contamination-derived signals are identified and controlled for wherever possible.",
+      "authors": [
+        "Bhattacharya A",
+        "Shepherd C",
+        "El-Assaad F"
+      ],
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "publicationDate": "Dec 7, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43137330/",
+      "pathogen": "bartonella",
+      "pathogenColor": "#db2777",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-07T17:41:32.141Z"
+    },
+    {
+      "pmid": "43145020",
+      "title": "Association Between Social Vulnerability and Lyme Disease Across Urban-Rural Contexts in High-Incidence States, United States, 2001-2019.",
+      "abstract": "Lyme disease is the most reported vector-borne disease in the United States (U.S.), but relationships between social vulnerability (SV) and disease risk remain unclear with implications for health equity. Importantly, the relationship between Lyme disease and SV may vary across urban-rural contexts, yet this potential effect modification has not been explored. We examined the association between reported Lyme disease incidence and SV in high-incidence U.S. states within varying urban-rural contexts. We used generalized linear mixed models to examine the relationship between reported annual county-level Lyme disease incidence and the Social Vulnerability Index and its themes in high-incidence states from 2001 to 2019. We investigated effect modification by urbanicity using interaction and stratified analyses accounting for spatial and temporal autocorrelation. Across all counties in high-incidence states, SV was negatively associated with reported Lyme disease incidence for total SV (adjusted Incidence Rate Ratio [IRR] comparing highest vs. lowest SV quartiles 0.73, 95% CI: 0.59-0.90) and socioeconomic SV (IRR comparing second-highest vs. lowest SV quartiles 0.82, 95% CI: 0.72-0.93). There were no significant interactions between SV and urban-rural context. However, analyses stratified by urbanicity suggest the direction and magnitude of the association between SV and reported incidence may differ among urban and non-urban counties. Increases in reported incidence possibly due to geographic expansion and increased surveillance and awareness during the study period complicate interpretation of these findings. Reported Lyme disease incidence was associated with multiple measures of SV, and some associations were suggestive of potential modification by urbanicity. More study is warranted to investigate relationships between Lyme disease incidence, social vulnerability and urbanicity to inform future prioritization of counties for public health interventions.",
+      "authors": [
+        "Herb HE",
+        "Fonseca DM",
+        "Papatheodorou SI"
+      ],
+      "journal": "Zoonoses and public health",
+      "publicationDate": "Dec 06, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43145020/",
+      "pathogen": "lyme",
+      "pathogenColor": "#059669",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-07T17:41:23.285Z"
     },
     {
       "pmid": "43143259",
@@ -115,30 +184,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:30.664Z"
-    },
-    {
-      "pmid": "43137330",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "abstract": "The infectious hypothesis of Alzheimer's disease (AD) proposes that microbial pathogens may contribute to neuroinflammation and AD pathology, challenging the assumption of a sterile brain. Recent investigations of low-biomass postmortem brain tissues have reported bacterial signals in both AD and controls (e.g. Hu et. al., 2023; Emery et. al., 2022). However, findings remain inconsistent, which may be due to methodological variability, and microbial contamination. To date, the highly sensitive technique of metaproteomic profiling has not been examined as an alternate approach, and this study aims to fill this gap. Brain regions with variable AD neuropathology were profiled using high-sensitivity metaproteomics, supported by spike-in standards and limit-of-detection experiments to quantify assay sensitivity in low-biomass tissue. Standardised bioinformatic pipelines were used. Detected taxa were triaged using a categorical framework (known CNS pathogens; contaminants, beneficial/probiotic organisms; not-yet-categorised candidates) based on prior reports in the literature, enabling separation of relevant taxa from the background contamination signal. Bacterial and fungal proteins were detectable in all samples. As expected, signals were dominated by environmental and laboratory-introduced organisms (e.g. multiple Staphylococcus sp., Klebsiella sp., Salmonella sp., Bartonella sp.). At the same time, a smaller fraction comprised known neurotropic pathogens and candidate dementia-associated taxa, including meningitis agents, spirochetes, and biofilm-forming species (e.g. Treponema pallidum, Neisseria meningitidis, Haemophilus influenzae, Cryptococcus neoformans, multiple Rickettsia sp.). Importantly, many of these pathogens have been previously reported in the AD hippocampus and cingulate cortex. These results suggest that microbiome proteins can be detected in the human brain, implying that the brain is not strictly sterile and may harbour a low-biomass microbiome. Integrating high-sensitivity metaproteomics, including contamination checks, and organism-level risk categorisation, provides the methodological framework for future studies to evaluate the infection-AD hypothesis in postmortem brain tissue. Measures should be put in place to prioritise the identification of CNS-tropic and AD-linked organisms while ensuring that contamination-derived signals are identified and controlled for wherever possible.",
-      "authors": [
-        "Bhattacharya A",
-        "Shepherd C",
-        "El-Assaad F"
-      ],
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "publicationDate": "Dec 4, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43137330/",
-      "pathogen": "bartonella",
-      "pathogenColor": "#db2777",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-06T14:46:24.021Z"
+      "fetchedAt": "2026-12-07T17:41:38.771Z"
     },
     {
       "pmid": "43130666",
@@ -161,7 +207,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:16.167Z"
+      "fetchedAt": "2026-12-07T17:41:24.022Z"
     },
     {
       "pmid": "43137525",
@@ -184,7 +230,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:23.405Z"
+      "fetchedAt": "2026-12-07T17:41:31.510Z"
     },
     {
       "pmid": "43125871",
@@ -207,7 +253,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:17.439Z"
+      "fetchedAt": "2026-12-07T17:41:25.270Z"
     },
     {
       "pmid": "43125559",
@@ -230,7 +276,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:18.083Z"
+      "fetchedAt": "2026-12-07T17:41:25.893Z"
     },
     {
       "pmid": "43123016",
@@ -253,7 +299,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:19.310Z"
+      "fetchedAt": "2026-12-07T17:41:27.143Z"
     },
     {
       "pmid": "43122806",
@@ -275,7 +321,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:19.937Z"
+      "fetchedAt": "2026-12-07T17:41:27.893Z"
     },
     {
       "pmid": "43122800",
@@ -297,7 +343,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:20.566Z"
+      "fetchedAt": "2026-12-07T17:41:28.530Z"
     },
     {
       "pmid": "43125854",
@@ -320,7 +366,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:31.895Z"
+      "fetchedAt": "2026-12-07T17:41:40.111Z"
     },
     {
       "pmid": "43118492",
@@ -343,7 +389,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:33.116Z"
+      "fetchedAt": "2026-12-07T17:41:41.359Z"
     },
     {
       "pmid": "43102672",
@@ -366,7 +412,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:34.345Z"
+      "fetchedAt": "2026-12-07T17:41:42.655Z"
     },
     {
       "pmid": "43085938",
@@ -389,7 +435,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:28.350Z"
+      "fetchedAt": "2026-12-07T17:41:35.925Z"
     },
     {
       "pmid": "43111008",
@@ -412,7 +458,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:25.875Z"
+      "fetchedAt": "2026-12-07T17:41:34.030Z"
     },
     {
       "pmid": "43063209",
@@ -435,7 +481,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:28.964Z"
+      "fetchedAt": "2026-12-07T17:41:36.571Z"
     },
     {
       "pmid": "43093111",
@@ -458,7 +504,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:35.715Z"
+      "fetchedAt": "2026-12-07T17:41:43.912Z"
     },
     {
       "pmid": "43124274",
@@ -481,53 +527,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:18.698Z"
-    },
-    {
-      "pmid": "43112313",
-      "title": "Characterizing the cold tolerance of Borrelia burgdorferi-infected and uninfected adult Ixodes scapularis (Acari: Ixodidae).",
-      "abstract": "Shorter, warmer winters are inviting the northward expansion of black-legged ticks (Ixodes scapularis Say 1821) and Lyme disease (caused by Borrelia burgdorferi Johnson et al. 1984, Baranton et al. 1992) in Canada. Thus, continued winter climate change may support increased abundance and disease spread. However, we do not fully understand the overwintering physiology of this species of tick, including the potential role of B. burgdorferi in driving winter survival, which limits our ability to predict changes to populations of I. scapularis. To improve this predictive capacity, we examined the thermal and microbial drivers of survival in overwintering I. scapularis. Using adult ticks field-collected in Nova Scotia, we evaluated cold tolerance in the fall and spring by measuring median lethal temperature (LT50) and cold tolerance strategy. We also determined the supercooling point of adult ticks and measured cryoprotectant concentrations. We used nested PCR to test ticks for infection with B. burgdorferi. Ticks prepared for winter by accumulating glycerol and survived acute exposures to lower temperatures than ticks in the spring. Slow cooling also enhanced their ability to tolerate low temperatures. However, infection did not impact cold tolerance. Overall, this research provides physiological information that will inform models predicting the abundance and disease risk associated with tick range expansion in Canada.",
-      "authors": [
-        "Lauzon MC",
-        "Gough AL",
-        "van Oirschot ML"
-      ],
-      "journal": "Journal of medical entomology",
-      "publicationDate": "Nov 06, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43112313/",
-      "pathogen": "lyme",
-      "pathogenColor": "#059669",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-06T14:46:21.809Z"
-    },
-    {
-      "pmid": "43081211",
-      "title": "First molecular detection of Ehrlichia spp. and Theileria spp. closely related to Theileria parva in Hyalomma dromedarii ticks infesting camels in the United Arab Emirates.",
-      "abstract": "Tick-borne pathogens pose a growing threat to animal health and livestock production, particularly in arid regions where Hyalomma ticks are abundant. Hyalomma dromedarii, the predominant camel tick in the Middle East and North Africa, has been implicated in the transmission of several bacterial and protozoal pathogens. Despite the economic importance of camels in the United Arab Emirates (UAE), comprehensive surveillance of tick-borne microorganisms in H. dromedarii across the country remains limited. This study investigated the occurrence of Anaplasma, Rickettsia, Ehrlichia, Theileria, and Babesia in H. dromedarii collected from camels in the UAE and characterized the detected pathogens using molecular and phylogenetic analyses. A total of 804 camels from 182 farms in Abu Dhabi, Dubai, Sharjah, and Umm Al Quwain were examined between June 2022 and October 2023. One semi-engorged female H. dromedarii tick was selected from each camel whenever available, yielding 671 ticks for molecular analysis. Genomic DNA was extracted and screened using polymerase chain reaction (PCR) assays targeting Anaplasma, Rickettsia, Ehrlichia, Theileria, and Babesia. Positive amplicons were confirmed by Sanger sequencing, and phylogenetic analyses were performed to determine their genetic relationships with previously reported isolates. No evidence of Anaplasma, Rickettsia, or Babesia DNA was detected in the analyzed ticks. In contrast, Theileria and Ehrlichia DNA were detected in 0.60% (4/671) and 0.30% (2/671) of samples, respectively. The detected Ehrlichia represents the first molecular record of this genus in H. dromedarii from the UAE. One Theileria sequence exhibited 98.96% nucleotide similarity to Theileria parva; however, species-specific PCR failed to confirm T. parva, indicating that the detected organism was a closely related Theileria species rather than confirmed T. parva. Phylogenetic analyses showed that the detected Ehrlichia and Theileria sequences clustered with corresponding reference sequences reported previously from other geographical regions. This study provides the first molecular evidence of Ehrlichia in H. dromedarii ticks in the UAE and identifies a Theileria isolate closely related to T. parva. Although pathogen prevalence was low, these findings expand current knowledge of tick-borne microorganisms associated with camel ticks in the UAE and highlight the need for continued molecular surveillance to clarify the epidemiological significance, host-pathogen interactions, and potential veterinary and One Health implications of these microorganisms in the region.",
-      "authors": [
-        "Masri MTA",
-        "Ali AS",
-        "Muzaffar SB"
-      ],
-      "journal": "Veterinary world",
-      "publicationDate": "Oct 31, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43081211/",
-      "pathogen": "babesia",
-      "pathogenColor": "#2563eb",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-06T14:46:36.334Z"
+      "fetchedAt": "2026-12-07T17:41:26.516Z"
     },
     {
       "pmid": "43107446",
@@ -550,7 +550,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:33.727Z"
+      "fetchedAt": "2026-12-07T17:41:42.026Z"
     },
     {
       "pmid": "43093942",
@@ -573,7 +573,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:27.102Z"
+      "fetchedAt": "2026-12-07T17:41:34.648Z"
     },
     {
       "pmid": "43093942",
@@ -596,7 +596,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:34.972Z"
+      "fetchedAt": "2026-12-07T17:41:43.287Z"
     },
     {
       "pmid": "43090472",
@@ -619,7 +619,30 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:27.728Z"
+      "fetchedAt": "2026-12-07T17:41:35.277Z"
+    },
+    {
+      "pmid": "43145432",
+      "title": "Climate, host and landscape determinants of bovine babesiosis in Great Britain: analysis of Imidocarb treatment notifications, 2016-2024.",
+      "abstract": "Bovine babesiosis is a clinically important tick-borne disease of cattle in Great Britain, yet its spatial distribution and key geographical risk factors remain poorly characterised due to limited routine surveillance. Imidocarb dipropionate (Imizol), the only licensed treatment for bovine babesiosis, must be notified to the Animal and Plant Health Agency whenever it is prescribed or administered to cattle. These compulsory notifications therefore provide a proxy dataset for examining spatial patterns in clinically recognised bovine babesiosis. Imizol notification records from 2016 to 2024 were used as a proxy for disease occurrence to model the spatial suitability for bovine babesiosis in Great Britain. Presence was defined at a 2&#xa0;km grid resolution and modelled using machine learning. Predictor variables captured seasonal climate, vegetation greenness, livestock densities and predicted habitat suitability for red, roe and fallow deer as key risk factors. Models were trained using southwest England data from 2016 to 2022, temporally validated using southwest England data from 2023 to 2024, and externally evaluated using independent data from outside the training region. Models showed high performance in internal cross-validation (mean AUC&#x2009;=&#x2009;0.81; mean correlation&#x2009;=&#x2009;0.55) and temporal validation (continuous Boyce Index&#x2009;=&#x2009;0.81), and external validation outside southwest England indicated moderate transferability (Boyce Index&#x2009;=&#x2009;0.58). Climatic predictors accounted for the greatest relative influence in the models, particularly autumn cooling (mean relative influence&#x2009;=&#x2009;37.3%) and atmospheric moisture (8.5%), consistent with seasonal climatic constraints on tick activity. Among non-climatic predictors, roe deer habitat suitability and sheep density contributed moderate influence, while vegetation greenness had a smaller effect. Proportional land-cover variables showed consistently low individual influence. Mandatory veterinary medicines notification data can be used as a proxy for disease occurrence to model spatial suitability of bovine babesiosis at national scale. Seasonal climatic constraints on tick activity and host-associated factors were the strongest determinants of predicted disease patterns. Resulting risk maps may help anticipate areas of elevated risk and guide disease surveillance at regional scales, including highlighting locations where environmental conditions appear suitable for disease occurrence but treated cases have not yet been reported.",
+      "authors": [
+        "Shanks S",
+        "Duncan J",
+        "Johnson N"
+      ],
+      "journal": "Parasites & vectors",
+      "publicationDate": "Sep 16, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43145432/",
+      "pathogen": "babesia",
+      "pathogenColor": "#2563eb",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-07T17:41:38.144Z"
     },
     {
       "pmid": "43127486",
@@ -642,7 +665,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:16.791Z"
+      "fetchedAt": "2026-12-07T17:41:24.648Z"
     },
     {
       "pmid": "43133548",
@@ -665,30 +688,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-06T14:46:31.280Z"
-    },
-    {
-      "pmid": "43106849",
-      "title": "Untitled",
-      "abstract": "Bartonella henselae represents a significant zoonotic threat for humans and has diagnostic challenges. In addition, any commercial vaccine isn't currently available. In this study, bioinformatics and immunoinformatics analyses were used to identify the vaccine and diagnostic epitopes of B. henselae MopA, VceA, and LemA proteins. Initially, the physicochemical properties, secondary structures, and antigenicity of the MopA, VceA, and LemA proteins from B. henselae were evaluated. Then, B and T-cell epitopes were predicted, and further analyzed in terms of antigenicity, allergenicity, solubility, and homology to the human proteome to determine suitable candidates for the final vaccine construct. The normal mode and molecular docking analyses were performed between the final vaccine construct and the TLR2 receptor. Finally, the immune response against the final vaccine construct was predicted. In silico analyses identified many B and T-cell epitopes with promising immunological and physicochemical properties. Among these, several epitopes showed high antigenicity scores (EINARVNQI, RAANALTVK, SVQIDTRTK and TSGQVISEDVGIKLE). In addition, the newly designed vaccine construct containing epitopes from MopA, Vce, and LemA proteins was found to interact with TLR2 and may stimulate adaptive immune responses. The present study provides a comprehensive in silico epitope mapping of MopA, VceA, and LemA proteins of B. henselae. The identified epitopes and the vaccine construct can be candidate antigens for the development of serological tests and peptide vaccines. However, experimental studies are needed to validate their diagnostic performance and immunogenic potential.",
-      "authors": [
-        "G&#xfc;vendi M",
-        "Karakavuk M",
-        "De&#x11f;irmenci D&#xf6;&#x15f;kaya A"
-      ],
-      "journal": "BioImpacts : BI",
-      "publicationDate": "09 07, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43106849/",
-      "pathogen": "bartonella",
-      "pathogenColor": "#db2777",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-06T14:46:26.488Z"
+      "fetchedAt": "2026-12-07T17:41:39.461Z"
     }
   ]
 }
