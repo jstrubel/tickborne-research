@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:18:25.120Z",
+  "generatedAt": "2026-12-09T19:31:09.303Z",
   "totalPapers": 30,
   "papers": [
     {
@@ -23,7 +23,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:20.979Z"
+      "fetchedAt": "2026-12-09T19:31:05.778Z"
     },
     {
       "pmid": "43116640",
@@ -46,7 +46,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:13.477Z"
+      "fetchedAt": "2026-12-09T19:30:57.484Z"
     },
     {
       "pmid": "43146260",
@@ -69,7 +69,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:10.903Z"
+      "fetchedAt": "2026-12-09T19:30:54.967Z"
     },
     {
       "pmid": "43129812",
@@ -92,7 +92,98 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:12.851Z"
+      "fetchedAt": "2026-12-09T19:30:56.858Z"
+    },
+    {
+      "pmid": "43153615",
+      "title": "Public Health Impact Evaluation of Vector-Borne Disease Centers of Excellence Program, United States, 2017-2022.",
+      "abstract": "We used the Centers for Disease Control and Prevention's Science Impact Framework to assess whether the Vector-Borne Disease (VBD) Regional Centers of Excellence (COE) program achieved its objectives in applied research, training, and collaboration during 2017-2022. The 5 participating US COEs produced 482 peer-reviewed publications with 3,149 citations. Thousands of students and professionals were trained in public health entomology, and some entered positions in academia or local, state, and federal public health agencies. Collaborations across 165 institutions informed VBD policy, contributed to the development of a national VBD strategy, and leveraged additional funding for the field. The program met nearly all objectives and laid the foundation for the second round of the COE program (2022-2027) and for a new Training and Evaluation Centers program (2023-2028), which expanded nonresearch activities. Continued investment in the public health entomology workforce will be critical to promote VBD prevention and control capacity.",
+      "authors": [
+        "Ledermann JP",
+        "Eisen L",
+        "Borchert JN"
+      ],
+      "journal": "Emerging infectious diseases",
+      "publicationDate": "Dec 9, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43153615/",
+      "pathogen": "lyme",
+      "pathogenColor": "#059669",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-09T19:30:48.391Z"
+    },
+    {
+      "pmid": "43158472",
+      "title": "Current status and future outlook of zoonotic protozoal diseases in China.",
+      "abstract": "SUMMARYZoonotic protozoal diseases pose severe threats to global public health and the livestock industry. Characterized by high pathogenicity and rapid transmission, diseases such as toxoplasmosis, cryptosporidiosis, babesiosis, giardiasis, and leishmaniasis are spreading because of urbanization and expanding host niches. Although molecular and omics-based diagnostics have increased the sensitivity of parasite detection, effective eradication remains constrained by emerging drug resistance, challenges in vector control, and inadequate interdisciplinary cooperation. This review systematically summarizes the life history, epidemiology, pathogenic mechanisms, diagnostics, and treatment of these diseases in China. Furthermore, by exploring optimized strategies, this review aims to provide a theoretical basis and practical reference for the precise prevention and control of zoonotic protozoal diseases.",
+      "authors": [
+        "Su Z",
+        "Li Q",
+        "Zhang Y"
+      ],
+      "journal": "Clinical microbiology reviews",
+      "publicationDate": "Dec 09, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43158472/",
+      "pathogen": "babesia",
+      "pathogenColor": "#2563eb",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-09T19:31:02.597Z"
+    },
+    {
+      "pmid": "43153626",
+      "title": "Effect of Commercial Pesticide Application on Backyard Populations of Blacklegged Ticks, Wisconsin, USA, 2023-2024.",
+      "abstract": "The blacklegged tick (Ixodes scapularis) is the primary vector for important tickborne pathogens, including Borrelia burgdorferi, the causative agent of Lyme disease. The commercial application of pesticides around homes is often used to control mosquitoes; it can be optimized to include measures that reduce human-tick interactions. We evaluated contracted pest control services offered by a global company, Rentokil-Terminix, for effectiveness in reducing the density and occurrence of blacklegged tick nymphs. We investigated 3 service options for controlling mosquitoes, ticks, or both in residential backyards in northwest Wisconsin, USA, during 2023 and 2024. All services resulted in reductions of nymphs, the stage mainly associated with transmission of B. burgdorferi. Properties that received services targeting both mosquitoes and ticks had the lowest densities in the treated zones in both years. Because applications that targeted mosquitoes consistently reduced blacklegged tick nymphs, our findings indicate that those treatments have collateral benefits for public health.",
+      "authors": [
+        "Sieb ZJ",
+        "Zembsch T",
+        "Jansen D"
+      ],
+      "journal": "Emerging infectious diseases",
+      "publicationDate": "Dec 8, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43153626/",
+      "pathogen": "lyme",
+      "pathogenColor": "#059669",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-09T19:30:47.772Z"
+    },
+    {
+      "pmid": "43153614",
+      "title": "New Science, Collaborations, and Infrastructure to Prevent and Control Vector-Borne Diseases in the United States.",
+      "abstract": "",
+      "authors": [
+        "Beard CB",
+        "Petersen LR"
+      ],
+      "journal": "Emerging infectious diseases",
+      "publicationDate": "Dec 8, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43153614/",
+      "pathogen": "lyme",
+      "pathogenColor": "#059669",
+      "aiSummary": {
+        "whatTheyFound": "This paper investigates aspects of tick-borne infections.",
+        "whyItMatters": "Read the full abstract for clinical details.",
+        "limitations": "AI summary unavailable.",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-09T19:30:48.892Z"
     },
     {
       "pmid": "43152750",
@@ -115,7 +206,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:03.616Z"
+      "fetchedAt": "2026-12-09T19:30:49.521Z"
     },
     {
       "pmid": "43137330",
@@ -138,7 +229,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:12.201Z"
+      "fetchedAt": "2026-12-09T19:30:56.227Z"
     },
     {
       "pmid": "43145020",
@@ -161,7 +252,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:04.238Z"
+      "fetchedAt": "2026-12-09T19:30:50.142Z"
     },
     {
       "pmid": "43143259",
@@ -184,7 +275,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:19.062Z"
+      "fetchedAt": "2026-12-09T19:31:03.855Z"
     },
     {
       "pmid": "43130666",
@@ -207,7 +298,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:04.855Z"
+      "fetchedAt": "2026-12-09T19:30:50.777Z"
     },
     {
       "pmid": "43137525",
@@ -230,7 +321,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:11.566Z"
+      "fetchedAt": "2026-12-09T19:30:55.597Z"
     },
     {
       "pmid": "43125871",
@@ -253,7 +344,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:06.132Z"
+      "fetchedAt": "2026-12-09T19:30:52.040Z"
     },
     {
       "pmid": "43125559",
@@ -276,74 +367,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:06.752Z"
-    },
-    {
-      "pmid": "43123016",
-      "title": "Helminth-derived antimicrobial peptide combines direct microbicidal activity with targeted immunomodulation: a novel anti-Borrelia therapeutic candidate.",
-      "abstract": "We investigated the in vitro antimicrobial efficacy of anisaxin-2S (A-2S), a cecropin-like antimicrobial peptide from the nematode Anisakis spp., against Borrelia burgdorferi sensu stricto (s.s.) and its immunomodulatory activity in murine PMJ2-R macrophages. The antimicrobial efficacy of A-2S against B. burgdorferi s.s. was evaluated using fluorescence microscopy and flow cytometry, and its immunomodulatory effects were examined by analysing NF-&#x3ba;B activation and TNF&#x3b1; secretion in murine PMJ2-R macrophages following stimulation with B. burgdorferi s.s. A-2S achieved approximately 40% spirochete mortality within 96&#xa0;h while maintaining round-body and cystic formation below 5%, demonstrating greater efficacy than conventional antibiotics, bee venom, and melittin in limiting the formation of atypical bacterial forms. In macrophages, A-2S alone induced modest NF-&#x3ba;B activation without TNF&#x3b1; secretion, whereas in the presence of B. burgdorferi s.s., it suppressed pathogen-induced NF-&#x3ba;B phosphorylation and TNF&#x3b1; production, suggesting selective anti-inflammatory activity without broadly impairing innate immune responses. A-2S exhibited dual antimicrobial and immunomodulatory activities against B. burgdorferi s.s., reducing bacterial survival and limiting the formation of atypical forms while attenuating pathogen-induced inflammatory responses. These findings identify A-2S as a promising therapeutic candidate for Lyme disease that may overcome some limitations of conventional antibiotic therapy.",
-      "authors": [
-        "Arakelyan A",
-        "Majstorovi&#x107; J",
-        "Golovchenko M"
-      ],
-      "journal": "Journal of applied microbiology",
-      "publicationDate": "Dec 02, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43123016/",
-      "pathogen": "lyme",
-      "pathogenColor": "#059669",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-08T17:18:08.048Z"
-    },
-    {
-      "pmid": "43122806",
-      "title": "Tick-Borne Neurologic Infections.",
-      "abstract": "This article reviews various tick-borne infections and how they may cause neurologic disease. New tick-borne infections have been recently discovered (eg, Heartland and Bourbon viruses), and others have been increasing in incidence (eg, Powassan virus, Lyme disease). Human activities and climate change likely play a role in their expansion. The list of recognized neurologic effects of tick-borne diseases is expanding every year. Ticks are ancient parasitic arachnids that feed off the blood of various animals (including humans) and are found on every continent in the world, including Antarctica. They can transmit various pathogens including viruses, bacteria, and parasites. Neurologists should consider tick-borne diseases when patients have a clinically compatible illness with possible tick exposure in known endemic areas, working with infectious disease specialists to diagnose and treat suspected cases. Tick-borne diseases are largely preventable through measures such as wearing insect repellent, avoiding brushy areas, wearing pants and long-sleeved shirts, and performing tick checks.",
-      "authors": [
-        "Pastula DM",
-        "Bloch KC"
-      ],
-      "journal": "Continuum (Minneapolis, Minn.)",
-      "publicationDate": "Dec 02, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43122806/",
-      "pathogen": "lyme",
-      "pathogenColor": "#059669",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-08T17:18:08.681Z"
-    },
-    {
-      "pmid": "43122800",
-      "title": "What Neurologists Should Know About Climate Change and the Brain.",
-      "abstract": "Climate change contributes to neurologic disease through air pollution, extreme temperatures, and shifting infectious disease patterns. Particulate matter (particles 2.5 &#xb5;m or less), nitrogen dioxide, and related pollutants are linked to increased stroke, dementia, Parkinson disease, multiple sclerosis, migraine, sleep disruption, neurodevelopmental disorders, and amyotrophic lateral sclerosis risk and severity, largely through inflammation, oxidative stress, and vascular injury. Extreme heat and cold independently raise stroke, dementia-related hospitalization, and mortality, while rising nighttime temperatures impair sleep architecture and glymphatic clearance. Changing temperature and precipitation patterns are also expanding the range of tick, mosquito, and fungal vectors, increasing exposure to neuroinvasive infections such as Lyme disease, West Nile virus, and coccidioidomycosis. Prenatal air pollution exposure is further associated with neurodevelopmental disorders including autism spectrum disorder. These findings support integrating environmental exposure awareness into routine neurologic care and highlight the need for systems-level interventions, including surveillance, clinical decision support, and policy focused on emissions reduction, to address this growing and modifiable driver of neurologic disease burden.",
-      "authors": [
-        "Diaz MM",
-        "Saad A"
-      ],
-      "journal": "Continuum (Minneapolis, Minn.)",
-      "publicationDate": "Dec 02, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43122800/",
-      "pathogen": "lyme",
-      "pathogenColor": "#059669",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-08T17:18:09.324Z"
+      "fetchedAt": "2026-12-09T19:30:52.681Z"
     },
     {
       "pmid": "43125854",
@@ -366,7 +390,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:20.355Z"
+      "fetchedAt": "2026-12-09T19:31:05.138Z"
     },
     {
       "pmid": "43118492",
@@ -389,7 +413,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:21.605Z"
+      "fetchedAt": "2026-12-09T19:31:06.403Z"
     },
     {
       "pmid": "43102672",
@@ -412,7 +436,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:22.853Z"
+      "fetchedAt": "2026-12-09T19:31:07.678Z"
     },
     {
       "pmid": "43085938",
@@ -435,7 +459,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:15.992Z"
+      "fetchedAt": "2026-12-09T19:31:00.026Z"
     },
     {
       "pmid": "43111008",
@@ -458,7 +482,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:14.105Z"
+      "fetchedAt": "2026-12-09T19:30:58.108Z"
     },
     {
       "pmid": "43063209",
@@ -481,30 +505,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:16.616Z"
-    },
-    {
-      "pmid": "43093111",
-      "title": "Rickettsial Pathogens and Piroplasms Detected in Ticks Collected from Domestic Mammals in the Urab&#xe1; Region, Colombia.",
-      "abstract": "Ticks transmit a wide range of pathogens of veterinary and public health importance, yet information on tick-borne agents in the Urab&#xe1; region of Colombia remains scarce. A descriptive cross-sectional study was conducted in nine municipalities of Urab&#xe1;, Antioquia, encompassing dispersed rural areas, Indigenous communities, peri-urban areas, and urban centers. Ticks collected from cattle, equids, dogs, and pigs were morphologically identified and grouped into 139 homogeneous pools (901 ticks), which were screened by multiplex and conventional PCR for Rickettsia spp., Anaplasma spp., Ehrlichia spp., and piroplasms (Babesia spp./Theileria spp.); positive amplicons were sequenced, and phylogenetic analyses were performed for Rickettsia spp. and piroplasms. Overall, 35 pools (25.18%) were positive for at least one agent. Ehrlichia spp. showed the highest minimum infection rate (MIR; 18.87 per 1000 ticks), followed by Anaplasma spp. (8.88), Rickettsia spp. (6.66 by the multiplex assay and 8.88 by gltA amplification), and piroplasms (6.66). Rickettsia spp. sequences clustered within the spotted fever group, Anaplasma spp. sequences were identical to several members of the A. marginale group, and the piroplasm sequence clustered within Theileria equi genotype C, representing the first molecular report of this parasite in the region. Dermacentor nitens and Rhipicephalus microplus were positive for all agents evaluated. These findings provide molecular evidence of tick-borne agents of veterinary and potential zoonotic importance in Urab&#xe1; and support the strengthening of surveillance under a One Health approach.",
-      "authors": [
-        "Palacio-Garc&#xed;a LC",
-        "L&#xf3;pez-Osorio S",
-        "Holgu&#xed;n-Rocha AF"
-      ],
-      "journal": "Pathogens (Basel, Switzerland)",
-      "publicationDate": "Nov 17, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43093111/",
-      "pathogen": "babesia",
-      "pathogenColor": "#2563eb",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-08T17:18:24.120Z"
+      "fetchedAt": "2026-12-09T19:31:00.649Z"
     },
     {
       "pmid": "43124274",
@@ -527,7 +528,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:07.413Z"
+      "fetchedAt": "2026-12-09T19:30:53.296Z"
     },
     {
       "pmid": "43107446",
@@ -550,7 +551,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:22.236Z"
+      "fetchedAt": "2026-12-09T19:31:07.052Z"
     },
     {
       "pmid": "43093942",
@@ -573,7 +574,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:14.723Z"
+      "fetchedAt": "2026-12-09T19:30:58.734Z"
     },
     {
       "pmid": "43093942",
@@ -596,7 +597,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:23.474Z"
+      "fetchedAt": "2026-12-09T19:31:08.303Z"
     },
     {
       "pmid": "43090472",
@@ -619,7 +620,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:15.370Z"
+      "fetchedAt": "2026-12-09T19:30:59.398Z"
     },
     {
       "pmid": "43145432",
@@ -642,7 +643,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:18.406Z"
+      "fetchedAt": "2026-12-09T19:31:03.231Z"
     },
     {
       "pmid": "43127486",
@@ -665,7 +666,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:05.499Z"
+      "fetchedAt": "2026-12-09T19:30:51.422Z"
     },
     {
       "pmid": "43133548",
@@ -688,7 +689,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-08T17:18:19.692Z"
+      "fetchedAt": "2026-12-09T19:31:04.492Z"
     }
   ]
 }
