@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T11:41:28.806Z",
-  "totalPapers": 29,
+  "generatedAt": "2026-12-19T11:07:57.671Z",
+  "totalPapers": 30,
   "papers": [
     {
       "pmid": "43111008",
@@ -23,7 +23,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:21.255Z"
+      "fetchedAt": "2026-12-19T11:07:49.141Z"
     },
     {
       "pmid": "43116640",
@@ -46,7 +46,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:20.626Z"
+      "fetchedAt": "2026-12-19T11:07:48.496Z"
     },
     {
       "pmid": "43146260",
@@ -69,7 +69,30 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:18.753Z"
+      "fetchedAt": "2026-12-19T11:07:46.560Z"
+    },
+    {
+      "pmid": "43210786",
+      "title": "Integrated sentinel surveillance for Lyme disease in Ontario: Results from a pilot initiative.",
+      "abstract": "In Canada, Lyme disease, caused by Borrelia burgdorferi, is the most common vector-borne disease in people, with disease incidence continuing to increase due to the ongoing range expansion of the vector, Ixodes scapularis. Notable increases in exposure have also been documented in the canine population. In 2019, the Canadian Lyme Sentinel Network (CaLSeN) was launched to systematically collect longitudinal data on Lyme disease risk in specific areas across Canada (termed sentinel regions). Initial data collection focused solely on environmental sampling for ticks (i.e., tick dragging) with the network structured in a manner that would facilitate future integration of other types of data. Given strong evidence supporting the utility of veterinary data in Lyme disease surveillance, a pilot study was subsequently conducted within four sentinel regions of Ontario. The objective was to evaluate the feasibility and added value of integrating veterinary data into the sentinel surveillance program. In the spring of 2021 and 2022, tick dragging was conducted at sites across four sentinel regions representing established (Ottawa-Gatineau, Kingston), emerging (Hamilton), and low-risk (Muskoka) Lyme disease regions. Concurrently, ticks were collected from companion animals from 16 veterinary clinics in the fall of 2021 and 15 in the spring of 2022. Ixodes scapularis were tested for Borrelia burgdorferi, and another pathogen of human and animal health significance, Anaplasma phagocytophilum, using real-time polymerase chain reaction. Results of routine serological testing for canine exposure to B. burgdorferi and Anaplasma spp. were also collected from veterinary clinics. A veterinary staff survey evaluated the operational feasibility and acceptability of the approach. Through veterinary data, I. scapularis were consistently detected across all regions, notably outperforming environmental sampling in regions considered emerging and low-risk. Survey respondents endorsed the feasibility and high acceptability of veterinary participation while recommending digital data collection tools. These findings highlight the potential added value of targeted integration of veterinary data into sentinel surveillance for Lyme disease.",
+      "authors": [
+        "Akwo CTT",
+        "Jardine CM",
+        "Berke O"
+      ],
+      "journal": "PloS one",
+      "publicationDate": "12 18, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43210786/",
+      "pathogen": "lyme",
+      "pathogenColor": "#059669",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-19T11:07:35.694Z"
     },
     {
       "pmid": "43205957",
@@ -92,7 +115,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:08.309Z"
+      "fetchedAt": "2026-12-19T11:07:36.344Z"
     },
     {
       "pmid": "43197377",
@@ -115,7 +138,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:08.939Z"
+      "fetchedAt": "2026-12-19T11:07:37.000Z"
     },
     {
       "pmid": "43202828",
@@ -138,7 +161,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:15.595Z"
+      "fetchedAt": "2026-12-19T11:07:43.271Z"
     },
     {
       "pmid": "43191281",
@@ -160,7 +183,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:10.192Z"
+      "fetchedAt": "2026-12-19T11:07:38.299Z"
     },
     {
       "pmid": "43187912",
@@ -183,7 +206,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:10.862Z"
+      "fetchedAt": "2026-12-19T11:07:38.945Z"
     },
     {
       "pmid": "43192725",
@@ -206,7 +229,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:16.221Z"
+      "fetchedAt": "2026-12-19T11:07:43.919Z"
     },
     {
       "pmid": "43129812",
@@ -229,7 +252,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:19.999Z"
+      "fetchedAt": "2026-12-19T11:07:47.844Z"
     },
     {
       "pmid": "43186333",
@@ -252,7 +275,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:24.057Z"
+      "fetchedAt": "2026-12-19T11:07:52.798Z"
     },
     {
       "pmid": "43169923",
@@ -275,30 +298,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:24.685Z"
-    },
-    {
-      "pmid": "43160065",
-      "title": "Urban greenspaces in England and Scotland have a higher proportion of Borrelia afzelii in questing Ixodes ricinus nymphs, but lower overall Lyme borreliosis hazard than rural woodlands.",
-      "abstract": "Urbanisation is known to alter wildlife communities and habitat structure, with potential consequences for tick-borne pathogen transmission cycles. We investigated how the environmental hazard, prevalence and genospecies composition comprising the Borrelia burgdorferi sensu lato (s.l.) complex, the causative agents of Lyme borreliosis, differed between urban greenspaces and rural woodlands. Questing Ixodes ricinus nymphs collected between 2022-2024 from 154 urban greenspaces within 25 United Kingdom (UK) cities and 120 nearby rural woodlands were screened for B. burgdorferi s.l.. Of ticks that tested positive for B. burgdorferi s.l., B. afzelii comprised a greater proportion of positive samples in urban greenspaces (36%) compared to rural woodlands (31%), suggesting a relatively greater contribution of small mammal transmission hosts in urban environments. We also identified a marked latitudinal gradient in genospecies composition, with an increase in B. afzelii northward, which could reflect geographical differences in land cover and associated host community composition. In contrast, the prevalences of B. burgdorferi s.l. and of each of B. afzelii, B. garinii, B. valaisiana and B. burgdorferi s.s. did not differ between urban greenspaces and rural woodlands. Lyme borreliosis hazard (density of infected nymphs) was 4.4 times higher in rural woodlands than in urban greenspaces. Higher deer densities in rural habitats may contribute to this pattern by supporting larger tick populations. Although Lyme borreliosis hazard was substantially lower in urban greenspaces, infected nymphs were detected at 25% of urban sites. Given the high recreational use of these areas, urban greenspaces may represent an important source of human exposure to infected ticks and should be considered in Lyme borreliosis surveillance and public health strategies.",
-      "authors": [
-        "Plahe G",
-        "Hall J",
-        "Gilbert L"
-      ],
-      "journal": "Ticks and tick-borne diseases",
-      "publicationDate": "Dec 09, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43160065/",
-      "pathogen": "lyme",
-      "pathogenColor": "#059669",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-18T11:41:13.967Z"
+      "fetchedAt": "2026-12-19T11:07:53.451Z"
     },
     {
       "pmid": "43160555",
@@ -321,7 +321,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:25.932Z"
+      "fetchedAt": "2026-12-19T11:07:54.726Z"
     },
     {
       "pmid": "43158472",
@@ -344,7 +344,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:27.181Z"
+      "fetchedAt": "2026-12-19T11:07:56.029Z"
     },
     {
       "pmid": "43159630",
@@ -367,7 +367,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:18.125Z"
+      "fetchedAt": "2026-12-19T11:07:45.898Z"
     },
     {
       "pmid": "43143259",
@@ -390,7 +390,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:27.805Z"
+      "fetchedAt": "2026-12-19T11:07:56.670Z"
     },
     {
       "pmid": "43176430",
@@ -413,7 +413,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:12.099Z"
+      "fetchedAt": "2026-12-19T11:07:40.250Z"
     },
     {
       "pmid": "43159628",
@@ -436,7 +436,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:26.553Z"
+      "fetchedAt": "2026-12-19T11:07:55.376Z"
     },
     {
       "pmid": "43137525",
@@ -459,7 +459,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:19.377Z"
+      "fetchedAt": "2026-12-19T11:07:47.211Z"
     },
     {
       "pmid": "43187110",
@@ -482,7 +482,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:23.440Z"
+      "fetchedAt": "2026-12-19T11:07:52.151Z"
     },
     {
       "pmid": "43163955",
@@ -505,7 +505,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:17.494Z"
+      "fetchedAt": "2026-12-19T11:07:45.246Z"
     },
     {
       "pmid": "43162717",
@@ -528,7 +528,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:13.344Z"
+      "fetchedAt": "2026-12-19T11:07:41.546Z"
     },
     {
       "pmid": "43178647",
@@ -551,7 +551,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:11.480Z"
+      "fetchedAt": "2026-12-19T11:07:39.600Z"
     },
     {
       "pmid": "43196062",
@@ -573,7 +573,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:09.570Z"
+      "fetchedAt": "2026-12-19T11:07:37.649Z"
     },
     {
       "pmid": "43162137",
@@ -596,7 +596,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:25.306Z"
+      "fetchedAt": "2026-12-19T11:07:54.101Z"
     },
     {
       "pmid": "43187112",
@@ -619,7 +619,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:16.850Z"
+      "fetchedAt": "2026-12-19T11:07:44.592Z"
     },
     {
       "pmid": "43163994",
@@ -642,7 +642,30 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:12.721Z"
+      "fetchedAt": "2026-12-19T11:07:40.900Z"
+    },
+    {
+      "pmid": "43212583",
+      "title": "Diagnostic utility of a loop-mediated isothermal amplification test for rapid detection of Babesia gibsoni in canine blood samples.",
+      "abstract": "Tick-borne diseases caused by pathogens such as Babesia gibsoni are important causes of morbidity and mortality in dogs. Current molecular diagnostic tests typically require sample submission to centralised laboratory facilities, which can be costly and long turnaround times may delay the diagnosis and subsequent treatment decisions. Here, we evaluated an in-house isothermal nucleic acid amplification test (in-house INAAT) based on one-pot loop probe-mediated isothermal amplification (oLAMP), coupled with a qualitative lateral flow assay (LFA) readout, capable of detecting Babesia gibsoni at the point-of-care in 30 min. Diagnostic performance was assessed in 153 archived blood samples from dogs with suspected tick-borne disease, and results were compared with a reference quantitative PCR (qPCR) assay. The results of the in-house INAAT were fully concordant with those of the qPCR assay, yielding 100% (33/33) sensitivity [95% CI 89.6 - 100%], 100% (120/120) specificity [95% CI 96.9 - 100%], and overall accuracy of 100% [95 CI 97.6%-100%]. Inter-reader agreement was almost perfect (&#x3ba;&#x2009;=&#x2009;0.98), with agreement in 152/153 (99.3%) tests. The test evaluated in this study demonstrated complete agreement with qPCR for targeted molecular detection of Babesia gibsoni in archived whole blood samples. Prospective studies using freshly collected samples are required to confirm its performance under routine point-of-care conditions.",
+      "authors": [
+        "Liu C",
+        "Wang T",
+        "Lu X"
+      ],
+      "journal": "BMC veterinary research",
+      "publicationDate": "Sep 28, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43212583/",
+      "pathogen": "babesia",
+      "pathogenColor": "#2563eb",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-19T11:07:50.837Z"
     },
     {
       "pmid": "43187808",
@@ -665,7 +688,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-18T11:41:22.820Z"
+      "fetchedAt": "2026-12-19T11:07:51.497Z"
     }
   ]
 }
