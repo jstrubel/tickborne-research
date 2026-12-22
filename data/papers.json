@@ -1,29 +1,52 @@
 {
-  "generatedAt": "2026-12-21T13:40:06.261Z",
+  "generatedAt": "2026-12-22T13:03:01.486Z",
   "totalPapers": 30,
   "papers": [
     {
-      "pmid": "43116640",
-      "title": "Cold and Lonely: Low Microbial Abundance and No Core Microbiota in Mosquito Populations Across Greenland.",
-      "abstract": "Microbial symbionts are key players in insect ecology and evolution, but microbiota vary widely across and within host species. The microbiota of insect clades such as high-latitude mosquitoes remain understudied, despite their abundance and potential economic and medical relevance. Here, we resolve temporal and spatial variation in the abundance and diversity of bacteria and fungi associated with Ochlerotatus mosquitoes in Greenland. To this aim, we apply a comprehensive workflow combining the simultaneous characterisation of host, bacterial, and fungal marker regions, contamination filtering, as well as bacterial quantification and joint species distribution modelling. We find that 573 mosquitoes collected in five regions of Greenland between 2009 and 2024 represented two species (O. nigripes and O. impiger). Their microbial communities were low-abundance, highly diverse, and dominated by environmentally versatile taxa, showing high individual-to-individual- rather than spatio-temporal variation. DNA from local vertebrates and potential vertebrate pathogens (e.g., Bartonella) was detected, likely reflecting blood meals. These findings suggest that Greenland Ochlerotatus mosquitoes do not rely on core microbiota, but engage in flexible associations with diverse, low-abundance microbial communities. They also point to mosquitoes as potential vectors of bacterial and fungal pathogens in the Arctic.",
+      "pmid": "43225124",
+      "title": "Cognitive correlates of IFN-&#x3b1; activity in post-treatment Lyme disease syndrome.",
+      "abstract": "Persistent cognitive difficulties are among the most debilitating features of infection-associated chronic illness (IACI), including post-treatment Lyme disease syndrome (PTLDS). Recent evidence points to immune dysregulation, including increased levels of interferon-alpha (IFN-&#x3b1;) and autoantibodies, as a potential contributor to such symptoms. However, the relationship between the reported immunologic abnormalities and cognitive function has not been directly examined. We investigated whether IFN-&#x3b1; activity and anti-neural antibody autoreactivity, immune markers previously shown to be elevated in PTLDS relative to controls, correlate with objective cognitive performance. Data were analyzed from 18 patients with a history of Lyme disease and objective memory impairment. Serum IFN-&#x3b1; activity was measured by expression of interferon-inducible genes (IFI44, IFIT1) using a functional cell-based reporter assay and quantitative real-time PCR, and anti-neural antibody reactivity was measured by an immunoassay. Cognitive functioning was assessed using standardized objective measures across six domains. Higher IFN-&#x3b1; activity showed associations with poorer overall cognitive performance and worse verbal and visuospatial memory. Total anti-neural antibody reactivity did not show a significant relationship with cognitive performance. These findings provide preliminary evidence that activation of IFN-&#x3b1;-related pathways may be linked to cognitive dysfunction in PTLDS, consistent with the neurocognitive effects of IFN-&#x3b1; observed in other conditions. Larger, mechanistic studies are warranted to clarify the role of IFN-&#x3b1; in post-infectious cognitive symptoms and to evaluate its utility as a biomarker or therapeutic target in IACI.",
       "authors": [
-        "Guerrero DR",
-        "Roslin T",
-        "Ovaskainen OT"
+        "Kuvaldina M",
+        "Keilp J",
+        "Crow MK"
       ],
-      "journal": "Environmental microbiology reports",
-      "publicationDate": "Dec 28, 2026",
+      "journal": "Brain, behavior, & immunity - health",
+      "publicationDate": "Feb 09, 2027",
       "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43116640/",
-      "pathogen": "bartonella",
-      "pathogenColor": "#db2777",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43225124/",
+      "pathogen": "lyme",
+      "pathogenColor": "#059669",
       "aiSummary": {
         "whatTheyFound": "",
         "whyItMatters": "",
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:39:58.118Z"
+      "fetchedAt": "2026-12-22T13:02:35.487Z"
+    },
+    {
+      "pmid": "43223633",
+      "title": "[Preauricular lymphadenopathy].",
+      "abstract": "",
+      "authors": [
+        "Zongo L",
+        "Murcy F",
+        "Toni G"
+      ],
+      "journal": "La Revue de medecine interne",
+      "publicationDate": "Jan 07, 2027",
+      "articleType": "Letter",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43223633/",
+      "pathogen": "bartonella",
+      "pathogenColor": "#db2777",
+      "aiSummary": {
+        "whatTheyFound": "This paper investigates aspects of tick-borne infections.",
+        "whyItMatters": "Read the full abstract for clinical details.",
+        "limitations": "AI summary unavailable.",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-22T13:02:45.503Z"
     },
     {
       "pmid": "43146260",
@@ -46,7 +69,76 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:39:56.236Z"
+      "fetchedAt": "2026-12-22T13:02:52.383Z"
+    },
+    {
+      "pmid": "43221652",
+      "title": "Health burden of anaplasmosis, babesiosis, and Lyme disease in the United States.",
+      "abstract": "SUMMARYThe three most common pathogens transmitted by Ixodes ticks in the United States are Anaplasma phagocytophilum, Babesia microti, and Borrelia burgdorferi-the causative agents of anaplasmosis, babesiosis, and Lyme disease, respectively. Each is endemic in the Northeast and the Upper Midwest. In this targeted literature review, we compare the health burden of these three diseases in the United States. Lyme disease has a greater geographic distribution, disease frequency, and societal healthcare cost than either anaplasmosis or babesiosis, although the rate of increase in annual case numbers over the last decade has been less for Lyme disease than for anaplasmosis and babesiosis. Anaplasmosis and babesiosis cause more severe acute illness than Lyme disease. Babesiosis has higher healthcare costs per patient than Lyme disease and the highest mortality rate, particularly among immunocompromised patients. Overall, the three diseases have a significant impact on human health.",
+      "authors": [
+        "Navori EA",
+        "Bloch EM",
+        "Auwaerter PG"
+      ],
+      "journal": "Clinical microbiology reviews",
+      "publicationDate": "Dec 21, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43221652/",
+      "pathogen": "lyme",
+      "pathogenColor": "#059669",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-22T13:02:36.136Z"
+    },
+    {
+      "pmid": "43225572",
+      "title": "Clinical Characteristics and Outcomes of Patients With 16S Ribosomal RNA-Positive and Culture-Negative Infective Endocarditis.",
+      "abstract": "16S ribosomal RNA (rRNA) gene polymerase chain reaction (PCR) is a reliable diagnostic tool for infective endocarditis (IE) when cultures are negative, especially after antibiotic exposure. The clinical impact of PCR-based diagnosis in intensive care units is unclear. This study compared clinical characteristics, management, and outcomes according to valve culture and 16S&#x202f;rRNA PCR results. We performed a retrospective analysis of 358 patients with valve replacement (2014-2023) who had both valve culture and 16S&#x202f;rRNA PCR results. Patients were classified into 3 groups: valve culture positive (VC+), valve culture negative but PCR positive (VC-/PCR+), and negative for both (VC-/PCR-), irrespective of preoperative blood cultures. The VC+ category accounted for 55% (n = 197), VC-/PCR+ for 33% (n = 122), and VC-/PCR- for 11% (n = 38). In the VC-/PCR+ cohort, the distribution of causative organisms was different with streptococci (n = 64), Bartonella sp (n = 21), and staphylococci (n = 14). and 51 of 122 patients (42%) had negative blood cultures. PCR positivity prompted antibiotic adjustment in 57 cases (41 de-escalations and 21 class changes). Compared with VC+, related to the association with microbiological epidemiology, VC-/PCR+ had less preoperative organ failure (25% vs 31%; P < .001) and more preoperative antibiotic therapy >7&#x202f;days (48% vs 24%; P = .001). 16S&#x202f;rRNA PCR detects pathogens missed by culture and enables targeted antibiotic therapy. The VC-/PCR+ exhibited a different distribution of causative pathogens, a factor likely contributing to the observed differences in outcomes following IE surgery.",
+      "authors": [
+        "Carriere A",
+        "Suc G",
+        "Timsit JF"
+      ],
+      "journal": "Open forum infectious diseases",
+      "publicationDate": "Dec 21, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43225572/",
+      "pathogen": "bartonella",
+      "pathogenColor": "#db2777",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-22T13:02:45.003Z"
+    },
+    {
+      "pmid": "43221652",
+      "title": "Health burden of anaplasmosis, babesiosis, and Lyme disease in the United States.",
+      "abstract": "SUMMARYThe three most common pathogens transmitted by Ixodes ticks in the United States are Anaplasma phagocytophilum, Babesia microti, and Borrelia burgdorferi-the causative agents of anaplasmosis, babesiosis, and Lyme disease, respectively. Each is endemic in the Northeast and the Upper Midwest. In this targeted literature review, we compare the health burden of these three diseases in the United States. Lyme disease has a greater geographic distribution, disease frequency, and societal healthcare cost than either anaplasmosis or babesiosis, although the rate of increase in annual case numbers over the last decade has been less for Lyme disease than for anaplasmosis and babesiosis. Anaplasmosis and babesiosis cause more severe acute illness than Lyme disease. Babesiosis has higher healthcare costs per patient than Lyme disease and the highest mortality rate, particularly among immunocompromised patients. Overall, the three diseases have a significant impact on human health.",
+      "authors": [
+        "Navori EA",
+        "Bloch EM",
+        "Auwaerter PG"
+      ],
+      "journal": "Clinical microbiology reviews",
+      "publicationDate": "Dec 21, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43221652/",
+      "pathogen": "babesia",
+      "pathogenColor": "#2563eb",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-22T13:02:54.506Z"
     },
     {
       "pmid": "43210786",
@@ -69,7 +161,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:39:45.029Z"
+      "fetchedAt": "2026-12-22T13:02:38.055Z"
     },
     {
       "pmid": "43205957",
@@ -92,7 +184,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:39:45.666Z"
+      "fetchedAt": "2026-12-22T13:02:38.691Z"
     },
     {
       "pmid": "43197377",
@@ -115,7 +207,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:39:46.293Z"
+      "fetchedAt": "2026-12-22T13:02:39.336Z"
     },
     {
       "pmid": "43202828",
@@ -138,7 +230,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:39:53.115Z"
+      "fetchedAt": "2026-12-22T13:02:46.829Z"
     },
     {
       "pmid": "43191281",
@@ -160,7 +252,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:39:47.506Z"
+      "fetchedAt": "2026-12-22T13:02:40.656Z"
     },
     {
       "pmid": "43187912",
@@ -183,7 +275,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:39:48.133Z"
+      "fetchedAt": "2026-12-22T13:02:41.297Z"
     },
     {
       "pmid": "43192725",
@@ -206,30 +298,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:39:53.743Z"
-    },
-    {
-      "pmid": "43129812",
-      "title": "Post-cardiac injury syndrome presenting as fever of unknown origin following transcatheter aortic valve implantation: a case report.",
-      "abstract": "Post-cardiac injury syndrome (PCIS) is an inflammatory condition that may develop after cardiac procedures. Fever-dominant presentations without pericarditic chest pain are uncommon and may delay diagnosis. A 66-year-old man developed persistent fever up to 39.5&#xb0;C &#x223c;2 months after transcatheter aortic valve implantation (TAVI). C-reactive protein was 151&#x2005;mg/l, while serial procalcitonin measurements were negative. Blood cultures obtained before antibiotics and investigations for Bartonella and Brucella were negative. Computed tomography revealed splenic collections; aspiration yielded old blood with negative cultures, supporting the interpretation of sterile splenic haematomas. Transoesophageal echocardiography showed a normally functioning prosthesis without vegetations and a small circumferential pericardial effusion. Cardiac magnetic resonance (CMR) imaging demonstrated pericardial late gadolinium enhancement (LGE), supporting active pericardial inflammation. FDG-PET/CT was unavailable. Prednisone and colchicine were initiated, with resolution of fever within 48&#x2005;h and normalization of inflammatory markers within 1 week. PCIS should be considered after TAVI in patients with unexplained fever, even without chest pain. Cardiac magnetic resonance can support the diagnosis, while infective endocarditis must be carefully evaluated.",
-      "authors": [
-        "Doudein M",
-        "Shihab M",
-        "Al-Jazzar S"
-      ],
-      "journal": "European heart journal. Case reports",
-      "publicationDate": "Dec 14, 2026",
-      "articleType": "Case Reports",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43129812/",
-      "pathogen": "bartonella",
-      "pathogenColor": "#db2777",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-21T13:39:57.492Z"
+      "fetchedAt": "2026-12-22T13:02:47.516Z"
     },
     {
       "pmid": "43186333",
@@ -252,7 +321,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:40:01.558Z"
+      "fetchedAt": "2026-12-22T13:02:57.096Z"
     },
     {
       "pmid": "43169923",
@@ -275,7 +344,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:40:02.176Z"
+      "fetchedAt": "2026-12-22T13:02:57.758Z"
     },
     {
       "pmid": "43160555",
@@ -298,7 +367,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:40:03.410Z"
+      "fetchedAt": "2026-12-22T13:02:59.047Z"
     },
     {
       "pmid": "43158472",
@@ -321,7 +390,30 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:40:04.643Z"
+      "fetchedAt": "2026-12-22T13:03:00.485Z"
+    },
+    {
+      "pmid": "43225689",
+      "title": "Untitled",
+      "abstract": "Fleas of the genus Ctenocephalides are the most abundant hematophagous ectoparasites of companion animals and play an important role in the transmission and maintenance of vector-borne pathogens. They are vectors for various zoonotic pathogens, including Bartonella hensale, Rickettsia typhi, Rickettsia felis, and Yersinia pestis. The molecular evidence for flea species diversity, occurrence, and diversity of Rickettsia spp. and Wolbachia spp. in fleas infesting dogs is still extremely limited in Sri Lanka. This study employed a combined mitochondrial cytochrome c oxidase subunit 1 (COI) gene-based molecular technique together with detailed morphological characterization of flea species, characterization of associated culturable bacterial communities, and detection of Wolbachia and Rickettsia in fleas infesting dogs in Kalutara district, Sri Lanka. The collected fleas from dogs were initially identified using the standard taxonomic keys based on morphological characters such as the shape of the head, length of the first and second spines of the genal comb, and number of stout bristles on the dorsal margin of the hind tibia. Morphological identification of examined flea specimens was inconclusive due to the overlapping morphological characteristics among the closely related Ctenocephalides species. The molecular identification based on the COI sequence analyzed, all flea specimens were identified as Ctenocephalides orientis. This highlights the limitation of morphology-based identification in cryptic flea species, whereas molecular techniques provide more reliable species-level identification. The isolation and characterization of culturable bacteria associated with dog fleas revealed the presence of several culturable bacterial taxa, including Bacillus cereus, Bacillus halotolerans, Priesta aryabhattai, Priesta flexa, Staphylococcus spp., and Micrococcus yennanensis in Ctenocephalides spp. This study provides the first molecular evidence of both Rickettsia asembonensis and Wolbachia endosymbiont in the Ctenocephalides orientis in Sri Lanka. It indicates potential zoonotic disease transmission and public health risk associated with dog fleas. The present study provides baseline molecular data about the involvement of dog fleas in the epidemiology of flea-borne bacterial infection and highlights the need for molecular surveillance and vector control management. Further detecting Wolbachia endosymbiont in the dog-inhabiting fleas expands the current knowledge of flea-associated endosymbionts and provides a foundation for future studies to investigate their role in flea biology and the pathogen transmission dynamics in Sri Lanka.",
+      "authors": [
+        "Fernando K",
+        "Ranasinghe K",
+        "Rodrigo W"
+      ],
+      "journal": "Frontiers in parasitology",
+      "publicationDate": "12 07, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43225689/",
+      "pathogen": "bartonella",
+      "pathogenColor": "#db2777",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-22T13:02:44.263Z"
     },
     {
       "pmid": "43159630",
@@ -344,30 +436,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:39:55.614Z"
-    },
-    {
-      "pmid": "43143259",
-      "title": "Molecular detection and phylogenetic analysis of Hepatozoon canis in dogs and Hepatozoon felis in a captive tiger from Kerala, India.",
-      "abstract": "Hepatozoon spp. remain under-reported in South Asia despite high tick exposure. We investigated the occurrence, clinicopathological correlates, and molecular identity of Hepatozoon in dogs presented to a referral hospital in Kerala, India, and included opportunistic screening of a single captive tiger (Panthera tigris) from the same region. Dogs (n&#x202f;=&#x202f;9414) were screened by Field's-stained peripheral blood smears; smear-positive cases underwent haematology, selective serum biochemistry, and PCR targeting the 18S rRNA gene followed by sequencing and phylogenetic analysis. Gamonts were detected in 0.12% (11/9414) symptomatic dogs. Compared with healthy controls (n&#x202f;=&#x202f;7), infected dogs had significantly lower haemoglobin, haematocrit, erythrocyte indices and platelet counts, and higher granulocyte counts (p&#x202f;<&#x202f;0.05). Co-infections occurred in 36.4% (4/11) dogs (Ancylostoma, Babesia gibsoni, canine distemper, unsheathed microfilariae). Additionally, a blood sample from a captive tiger was screened opportunistically, yielding a PCR-confirmed Hepatozoon spp. infection; however, haematological data were unavailable for this host. PCR yielded the expected amplicons in all smear-positive cases. Sequencing of representative amplicons placed the canine isolate within H. canis and the tiger isolate within the H. felis clade. The study confirms H. canis circulation in dogs in central Kerala and documents a captive felid harbouring an H. felis lineage. These findings support including Hepatozoon in the differential for anaemia in dogs in southern India and adopting routine molecular confirmation with co-pathogen screening in endemic settings.",
-      "authors": [
-        "Muthulakshmi S",
-        "Preena P",
-        "Sivanand S"
-      ],
-      "journal": "Molecular and biochemical parasitology",
-      "publicationDate": "Dec 05, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43143259/",
-      "pathogen": "babesia",
-      "pathogenColor": "#2563eb",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-21T13:40:05.260Z"
+      "fetchedAt": "2026-12-22T13:02:51.735Z"
     },
     {
       "pmid": "43176430",
@@ -390,7 +459,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:39:49.501Z"
+      "fetchedAt": "2026-12-22T13:02:42.632Z"
     },
     {
       "pmid": "43159628",
@@ -413,30 +482,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:40:04.027Z"
-    },
-    {
-      "pmid": "43137525",
-      "title": "Beating-Heart Transplantation With Concomitant Zone 2 Arch Replacement.",
-      "abstract": "Heart transplantation with concomitant aortic surgery is rare, especially in the setting of redo cardiac surgery. A 51-year-old male patient with a history of type A aortic dissection repaired in 2018 with aortic root replacement, mechanical aortic valve replacement, and single-vessel coronary artery bypass graft with a vein graft to the right coronary artery, who presented with declining cardiac function in the setting of recent Bartonella infection and chronic residual aortic dissection, successfully underwent beating-heart transplantation and concomitant aortic arch replacement. This case presents a unique clinical challenge and a complex decision-making process involving the management of a patient with advanced heart failure, suspected Bartonella infection, extensive surgical history, and chronic aortic dissection. Heart transplantation with total arch reconstruction in the setting of prior type A repair is feasible in appropriately selected patients.",
-      "authors": [
-        "Mensah-Mamfo M",
-        "Prabhu NK",
-        "Keita MP"
-      ],
-      "journal": "JACC. Case reports",
-      "publicationDate": "Dec 03, 2026",
-      "articleType": "Case Reports",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43137525/",
-      "pathogen": "bartonella",
-      "pathogenColor": "#db2777",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-21T13:39:56.854Z"
+      "fetchedAt": "2026-12-22T13:02:59.681Z"
     },
     {
       "pmid": "43187110",
@@ -459,7 +505,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:40:00.945Z"
+      "fetchedAt": "2026-12-22T13:02:56.456Z"
     },
     {
       "pmid": "43163955",
@@ -482,30 +528,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:39:54.988Z"
-    },
-    {
-      "pmid": "43162717",
-      "title": "Divergent immune profiles in post-treatment lyme disease and recovery.",
-      "abstract": "Post-treatment Lyme disease (PTLD) is a chronic condition characterized by fatigue, cognitive dysfunction, and musculoskeletal pain, with unclear pathogenesis and no validated biomarkers. Using the Olink&#xae; Target Neurology and Inflammation panels, we measured 184 serum proteins approximately one year after Lyme disease from 68 patients with PTLD, 68 individuals who returned to health (RTH), and 70 healthy controls, and assayed cerebrospinal fluid from a subset of PTLD (n=17) and controls (n=18). Multiple inflammatory proteins involved in T-cell activation (IL-7, CD6, CD244), lymphoid trafficking (CCL19), and cytokine signaling (IL-20RA) were lower in RTH compared to PTLD and controls, consistent with prolonged immune resolution in RTH that was absent in PTLD. Kynureninase (KYNU), a tryptophan-metabolizing enzyme linked to neuroinflammation, was increased in PTLD sera and reduced in PTLD cerebrospinal fluid (CSF) compared to controls. A targeted assay revealed persistent kynurenine pathway activation after Lyme disease, with increased serum kynurenine in both PTLD and RTH. Tryptophan was elevated in RTH, suggesting post-infection mobilization. The kynurenine/tryptophan ratio was elevated in PTLD, driven by increased kynurenine rather than tryptophan depletion, and TNF correlated with KYNU and kynurenine within the PTLD group. While kynurenine pathway activation may represent a shared post-Lyme process, impaired immune resolution is a distinguishing feature of PTLD.",
-      "authors": [
-        "Adler BL",
-        "Kamalian A",
-        "Rebman AW"
-      ],
-      "journal": "Frontiers in immunology",
-      "publicationDate": "11 25, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43162717/",
-      "pathogen": "lyme",
-      "pathogenColor": "#059669",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-21T13:39:50.932Z"
+      "fetchedAt": "2026-12-22T13:02:49.793Z"
     },
     {
       "pmid": "43178647",
@@ -528,7 +551,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:39:48.762Z"
+      "fetchedAt": "2026-12-22T13:02:41.936Z"
     },
     {
       "pmid": "43196062",
@@ -550,7 +573,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:39:46.923Z"
+      "fetchedAt": "2026-12-22T13:02:40.012Z"
     },
     {
       "pmid": "43162137",
@@ -573,7 +596,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:40:02.797Z"
+      "fetchedAt": "2026-12-22T13:02:58.397Z"
     },
     {
       "pmid": "43187112",
@@ -596,30 +619,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:39:54.358Z"
-    },
-    {
-      "pmid": "43163994",
-      "title": "Ocular Lyme disease: Narrative review and case series.",
-      "abstract": "Lyme disease (LD) is a multisystem tick-borne infection with heterogeneous clinical manifestations. Ocular involvement is uncommon but may be sight-threatening and diagnostically challenging. We conducted a narrative review of the literature on ocular lyme borreliosis and a retrospective analysis of patients diagnosed at our institution over a 20-year period (2005-2025). Clinical features, diagnostic approaches, and treatment outcomes were evaluated. Eighty-six patients were included (mean age 38.0 &#xb1; 3.4 years; 62.8% male). Ocular involvement occurred at different stages of LD and affected the anterior segment (conjunctivitis, keratitis, episcleritis, and anterior uveitis), posterior segment (vitritis, retinal vasculitis, chorioretinitis, and cystoid macular edema), and neuro-ophthalmic system (optic neuritis, neuroretinitis, and cranial neuropathies). Posterior uveitis and retinal vasculitis were the most clinically significant findings. A history of tick bite was reported in less than half of the cases. Diagnosis required integration of epidemiologic exposure, clinical presentation, and laboratory testing, although serology and polymerase chain reaction showed important limitations. Most patients improved with systemic antibiotic therapy, while some developed persistent or recurrent inflammation. Ocular LD is a rare but clinically relevant condition with a broad spectrum of manifestations. A multimodal diagnostic approach and early treatment are essential to optimize the outcomes, although immune-mediated relapses may occur despite appropriate therapy.",
-      "authors": [
-        "Rissotto F",
-        "Oldoni G",
-        "Allegri P"
-      ],
-      "journal": "Saudi journal of ophthalmology : official journal of the Saudi Ophthalmological Society",
-      "publicationDate": "10 01, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43163994/",
-      "pathogen": "lyme",
-      "pathogenColor": "#059669",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-21T13:39:50.121Z"
+      "fetchedAt": "2026-12-22T13:02:48.589Z"
     },
     {
       "pmid": "43214743",
@@ -642,7 +642,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:39:52.496Z"
+      "fetchedAt": "2026-12-22T13:02:46.141Z"
     },
     {
       "pmid": "43212583",
@@ -665,7 +665,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:39:59.711Z"
+      "fetchedAt": "2026-12-22T13:02:55.147Z"
     },
     {
       "pmid": "43187808",
@@ -688,7 +688,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-21T13:40:00.327Z"
+      "fetchedAt": "2026-12-22T13:02:55.791Z"
     }
   ]
 }
