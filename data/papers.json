@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:00:21.699Z",
+  "generatedAt": "2026-12-27T12:13:42.976Z",
   "totalPapers": 30,
   "papers": [
     {
@@ -23,7 +23,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:04.870Z"
+      "fetchedAt": "2026-12-27T12:13:25.614Z"
     },
     {
       "pmid": "43223633",
@@ -46,7 +46,30 @@
         "limitations": "AI summary unavailable.",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:09.317Z"
+      "fetchedAt": "2026-12-27T12:13:29.681Z"
+    },
+    {
+      "pmid": "43243392",
+      "title": "Marine sulfated glycans inhibit the binding of Borrelia burgdorferi adhesins to heparin/GAGs.",
+      "abstract": "Recognition of host glycosaminoglycans (GAGs) is critical for the adhesion and colonization of Borrelia burgdorferi, but the structural requirements for these interactions remain incompletely understood. Using surface plasmon resonance (SPR), we characterized the heparin-binding properties of three B. burgdorferi adhesins: Bgp, DbpA-B31, and DbpB-B31. All three adhesins bound directly to heparin, with equilibrium dissociation constants (KD) of 2.18, 88.4, and 36.4&#x202f;nM, respectively. Subsequent competitive inhibition assays focused on Bgp and DbpB-B31 and evaluated heparin oligosaccharides, selectively desulfated heparins, mammalian GAGs, marine sulfated glycans, pentosan polysulfate (PPS), and chondroitin polysulfate (CPS). Competition assays identified N-sulfation and 6-O-sulfation as major determinants of binding, whereas 2-O-sulfation had a lower effect. DbpB-B31 showed chain-length dependence over dp4-dp20, Bgp whereas preferentially recognized longer oligosaccharides. Chondroitin sulfate E also exhibited strong inhibitory activity, indicating that recognition was not restricted to heparin/heparan sulfate backbones. Among the tested sulfated glycans, fucosylated chondroitin sulfate (HfFucCS) from Holothuria floridana was the most potent inhibitor of Bgp, with an IC50 of approximately 6&#x202f;ng/mL, whereas PPS was the strongest inhibitor of DbpB-B31. These findings reveal protein-specific sulfated-glycan recognition and identify promising candidates for disrupting B. burgdorferi-host GAG interactions.",
+      "authors": [
+        "Bu C",
+        "Xia K",
+        "Fernandes C"
+      ],
+      "journal": "Carbohydrate polymers",
+      "publicationDate": "Jan 01, 2027",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43243392/",
+      "pathogen": "lyme",
+      "pathogenColor": "#059669",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-27T12:13:21.098Z"
     },
     {
       "pmid": "43146260",
@@ -69,7 +92,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:13.640Z"
+      "fetchedAt": "2026-12-27T12:13:34.206Z"
     },
     {
       "pmid": "43235579",
@@ -92,7 +115,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:03.014Z"
+      "fetchedAt": "2026-12-27T12:13:23.677Z"
     },
     {
       "pmid": "43227235",
@@ -115,7 +138,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:04.253Z"
+      "fetchedAt": "2026-12-27T12:13:24.969Z"
     },
     {
       "pmid": "43221652",
@@ -138,7 +161,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:05.483Z"
+      "fetchedAt": "2026-12-27T12:13:26.260Z"
     },
     {
       "pmid": "43225572",
@@ -161,7 +184,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:08.817Z"
+      "fetchedAt": "2026-12-27T12:13:29.181Z"
     },
     {
       "pmid": "43233735",
@@ -184,7 +207,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:15.156Z"
+      "fetchedAt": "2026-12-27T12:13:35.963Z"
     },
     {
       "pmid": "43221652",
@@ -207,7 +230,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:15.777Z"
+      "fetchedAt": "2026-12-27T12:13:36.715Z"
     },
     {
       "pmid": "43210786",
@@ -230,30 +253,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:06.094Z"
-    },
-    {
-      "pmid": "43205957",
-      "title": "Lyme Disease Registry in Children (LymeRIC) study: a prospective cohort study protocol.",
-      "abstract": "Lyme disease is the most common vectorborne disease in the USA, with a peak in school-aged children. Most children have quick recovery with appropriate antibiotics. The nature and duration of symptoms after acute Lyme disease in children have not been well described. We will be conducting a prospective cohort study of children 1-17.5 years of age with suspected Lyme disease who present to one of 10 participating emergency departments or 11 primary care practices located in high Lyme disease incidence and geographically diverse areas. We will follow enrolled children for 6 months using electronic surveys (text or email). Our goal is to compare time to symptom resolution (primary) and impact on quality of life (secondary) for children with Lyme disease compared with clinical mimics (symptomatic children without Lyme disease) and healthy (non-illness) controls. Boston Children's Hospital, the single institutional review board (sIRB) approved the study protocol with reliance agreements with all other enrolling centres as well as the University of Pittsburgh data coordinating centre. Once the study is completed, we will publish our findings in peer-reviewed journals and share results at medical conferences.",
-      "authors": [
-        "Neville DNW",
-        "Wisniewski S",
-        "George EW"
-      ],
-      "journal": "BMJ open",
-      "publicationDate": "Dec 17, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43205957/",
-      "pathogen": "lyme",
-      "pathogenColor": "#059669",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-26T12:00:06.703Z"
+      "fetchedAt": "2026-12-27T12:13:26.902Z"
     },
     {
       "pmid": "43202828",
@@ -276,7 +276,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:10.539Z"
+      "fetchedAt": "2026-12-27T12:13:30.969Z"
     },
     {
       "pmid": "43192725",
@@ -299,7 +299,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:11.152Z"
+      "fetchedAt": "2026-12-27T12:13:31.627Z"
     },
     {
       "pmid": "43186333",
@@ -322,7 +322,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:17.610Z"
+      "fetchedAt": "2026-12-27T12:13:38.657Z"
     },
     {
       "pmid": "43169923",
@@ -345,7 +345,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:18.223Z"
+      "fetchedAt": "2026-12-27T12:13:39.386Z"
     },
     {
       "pmid": "43236570",
@@ -368,7 +368,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:01.785Z"
+      "fetchedAt": "2026-12-27T12:13:22.396Z"
     },
     {
       "pmid": "43236199",
@@ -391,7 +391,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:02.398Z"
+      "fetchedAt": "2026-12-27T12:13:23.038Z"
     },
     {
       "pmid": "43160555",
@@ -414,7 +414,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:19.470Z"
+      "fetchedAt": "2026-12-27T12:13:40.688Z"
     },
     {
       "pmid": "43158472",
@@ -437,7 +437,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:20.697Z"
+      "fetchedAt": "2026-12-27T12:13:41.976Z"
     },
     {
       "pmid": "43225689",
@@ -460,7 +460,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:08.201Z"
+      "fetchedAt": "2026-12-27T12:13:28.536Z"
     },
     {
       "pmid": "43159630",
@@ -483,7 +483,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:13.035Z"
+      "fetchedAt": "2026-12-27T12:13:33.560Z"
     },
     {
       "pmid": "43159628",
@@ -506,7 +506,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:20.085Z"
+      "fetchedAt": "2026-12-27T12:13:41.335Z"
     },
     {
       "pmid": "43239597",
@@ -529,7 +529,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:01.155Z"
+      "fetchedAt": "2026-12-27T12:13:21.748Z"
     },
     {
       "pmid": "43187110",
@@ -552,7 +552,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:17.017Z"
+      "fetchedAt": "2026-12-27T12:13:38.003Z"
     },
     {
       "pmid": "43163955",
@@ -575,7 +575,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:12.429Z"
+      "fetchedAt": "2026-12-27T12:13:32.922Z"
     },
     {
       "pmid": "43162137",
@@ -598,7 +598,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:18.842Z"
+      "fetchedAt": "2026-12-27T12:13:40.042Z"
     },
     {
       "pmid": "43187112",
@@ -621,7 +621,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:11.767Z"
+      "fetchedAt": "2026-12-27T12:13:32.280Z"
     },
     {
       "pmid": "43235197",
@@ -644,7 +644,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:03.641Z"
+      "fetchedAt": "2026-12-27T12:13:24.325Z"
     },
     {
       "pmid": "43214743",
@@ -667,7 +667,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:09.930Z"
+      "fetchedAt": "2026-12-27T12:13:30.319Z"
     },
     {
       "pmid": "43212583",
@@ -690,7 +690,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-26T12:00:16.399Z"
+      "fetchedAt": "2026-12-27T12:13:37.363Z"
     }
   ]
 }
