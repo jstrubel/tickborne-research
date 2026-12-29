@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:57:13.544Z",
+  "generatedAt": "2026-12-29T14:04:52.389Z",
   "totalPapers": 30,
   "papers": [
     {
@@ -23,7 +23,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:56:57.856Z"
+      "fetchedAt": "2026-12-29T14:04:36.072Z"
     },
     {
       "pmid": "43223633",
@@ -46,7 +46,7 @@
         "limitations": "AI summary unavailable.",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:57:01.048Z"
+      "fetchedAt": "2026-12-29T14:04:38.945Z"
     },
     {
       "pmid": "43243392",
@@ -69,7 +69,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:56:53.464Z"
+      "fetchedAt": "2026-12-29T14:04:31.453Z"
     },
     {
       "pmid": "43146260",
@@ -92,7 +92,30 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:57:05.441Z"
+      "fetchedAt": "2026-12-29T14:04:43.536Z"
+    },
+    {
+      "pmid": "43245860",
+      "title": "Fever of Unknown Origin Associated With Blood and Tissue Protozoan Parasites: A Systematic Review of Case Reports.",
+      "abstract": "Fever of unknown origin (FUO), defined as a persistent fever &#x2265;&#x2009;38.3&#xb0;C for more than 3&#x2009;weeks without a clear etiology, remains a significant diagnostic challenge. While infectious diseases are primary contributors, particularly in low- and middle-income regions, parasitic etiologies are often underrecognized. This systematic review evaluates reported parasitic causes of FUO to address diagnostic gaps, highlight clinical implications, and improve diagnostic accuracy. Following the PRISMA guidelines, a systematic review was conducted across PubMed, Scopus, Web of Science, Embase databases, and Google Scholar search engine for studies published between January 2010 and March 2025. The search focused on case reports and series documenting blood and tissue protozoa (e.g., Leishmania, Babesia, Toxoplasma, Trypanosoma, and Plasmodium) as etiologies of FUO. Extracted data included demographic profiles, parasite species, diagnostic methods, travel history, and clinical outcomes. From 2327 retrieved records, 31 articles (reporting 34 cases) were included. The mean patient age was 38&#x2009;years, with males accounting for 70.6% of the included cases. Plasmodium spp. were the most frequent etiologies (44.1%), followed by Babesia spp. (20.6%), Toxoplasma gondii (17.6%), and Leishmania spp. (11.8%). Microscopic examination (76.5%) and PCR (58.8%) were the primary diagnostic tools. Cases spanned 17 countries, with the USA reporting the highest frequency (20.6%). Following targeted treatment, 91.2% of patients achieved complete recovery. Protozoan infections are significant but underrecognized causes of FUO. While travel to endemic areas is a primary risk factor, parasitic etiologies must be considered even in the absence of recent travel history. Diagnostic clues include specific hematologic abnormalities and clinical markers like splenomegaly. Although traditional microscopy remains fundamental, molecular and genomic techniques are vital for resolving complex or low-parasitemia cases. A detailed exposure history and repeated testing are essential to minimize diagnostic delays and optimize patient outcomes.",
+      "authors": [
+        "Aminizadeh S",
+        "Zafari S",
+        "Alizadeh G"
+      ],
+      "journal": "Journal of tropical medicine",
+      "publicationDate": "12 24, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43245860/",
+      "pathogen": "babesia",
+      "pathogenColor": "#2563eb",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-29T14:04:45.323Z"
     },
     {
       "pmid": "43235579",
@@ -115,7 +138,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:56:55.986Z"
+      "fetchedAt": "2026-12-29T14:04:34.090Z"
     },
     {
       "pmid": "43227235",
@@ -138,30 +161,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:56:57.240Z"
-    },
-    {
-      "pmid": "43221652",
-      "title": "Health burden of anaplasmosis, babesiosis, and Lyme disease in the United States.",
-      "abstract": "SUMMARYThe three most common pathogens transmitted by Ixodes ticks in the United States are Anaplasma phagocytophilum, Babesia microti, and Borrelia burgdorferi-the causative agents of anaplasmosis, babesiosis, and Lyme disease, respectively. Each is endemic in the Northeast and the Upper Midwest. In this targeted literature review, we compare the health burden of these three diseases in the United States. Lyme disease has a greater geographic distribution, disease frequency, and societal healthcare cost than either anaplasmosis or babesiosis, although the rate of increase in annual case numbers over the last decade has been less for Lyme disease than for anaplasmosis and babesiosis. Anaplasmosis and babesiosis cause more severe acute illness than Lyme disease. Babesiosis has higher healthcare costs per patient than Lyme disease and the highest mortality rate, particularly among immunocompromised patients. Overall, the three diseases have a significant impact on human health.",
-      "authors": [
-        "Navori EA",
-        "Bloch EM",
-        "Auwaerter PG"
-      ],
-      "journal": "Clinical microbiology reviews",
-      "publicationDate": "Dec 21, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43221652/",
-      "pathogen": "lyme",
-      "pathogenColor": "#059669",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-28T14:56:58.477Z"
+      "fetchedAt": "2026-12-29T14:04:35.415Z"
     },
     {
       "pmid": "43225572",
@@ -184,7 +184,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:57:00.547Z"
+      "fetchedAt": "2026-12-29T14:04:38.444Z"
     },
     {
       "pmid": "43233735",
@@ -207,7 +207,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:57:07.512Z"
+      "fetchedAt": "2026-12-29T14:04:47.443Z"
     },
     {
       "pmid": "43221652",
@@ -230,7 +230,30 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:57:08.132Z"
+      "fetchedAt": "2026-12-29T14:04:48.095Z"
+    },
+    {
+      "pmid": "43244980",
+      "title": "Molecular detection and phylogenetic characterization of Babesia- and Theileria-related lineages in the Lesser Egyptian Jerboa (Jaculus jaculus) from Saudi Arabia.",
+      "abstract": "Babesia and Theileria are tick-borne haemoprotozoan parasites that infect a wide range of vertebrate hosts. However, molecular information on piroplasmid diversity in desert rodents of the Arabian Peninsula remains limited. In this study, we investigated the occurrence and phylogenetic relationships of Babesia and Theileria related lineages in the Lesser Egyptian Jerboa Jaculus jaculus from central Saudi Arabia. Blood samples from 187 jerboas collected across six localities were screened using nested PCR targeting a partial region of the 18S rRNA gene. Overall, 85/187 (45.5%) samples were PCR positive for piroplasmid DNA. Sequence analysis identified 63 samples (33.7%) as Babesia related and 22 samples (11.8%) as Theileria related. The 63 Babesia related sequences were identical over the analysed region and formed a single haplotype, which clustered with members of the B. microti complex. The 22 Theileria related sequences likewise formed a single haplotype and clustered with rodent-associated lineage closely related to T. senegalensis and T. youngi, but the available data do not support species-level assignment. Prevalence estimates varied among localities, although statistical comparisons did not demonstrate significant differences after accounting for sampling variation and multiple comparisons. These findings expand the limited knowledge of piroplasmid diversity in Arabian desert rodents but do not establish reservoir competence, vector-mediated transmission, or zoonotic transmission. Future studies integrating systematic tick surveillance, multilocus sequencing, temporal sampling, and ecological analyses are needed to clarify the taxonomy and epidemiology of these parasite lineages.",
+      "authors": [
+        "Amor N",
+        "Farjallah S",
+        "Hussain Alamoudi K"
+      ],
+      "journal": "Polish journal of veterinary sciences",
+      "publicationDate": "Dec 17, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43244980/",
+      "pathogen": "babesia",
+      "pathogenColor": "#2563eb",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-29T14:04:45.985Z"
     },
     {
       "pmid": "43202828",
@@ -253,7 +276,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:57:02.304Z"
+      "fetchedAt": "2026-12-29T14:04:40.264Z"
     },
     {
       "pmid": "43192725",
@@ -276,7 +299,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:57:02.932Z"
+      "fetchedAt": "2026-12-29T14:04:40.924Z"
     },
     {
       "pmid": "43186333",
@@ -299,7 +322,30 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:57:09.375Z"
+      "fetchedAt": "2026-12-29T14:04:49.427Z"
+    },
+    {
+      "pmid": "43246670",
+      "title": "Lyme neuroborreliosis presenting with a neuralgic amyotrophy-like phenotype: clinical characteristics and exploratory comparison with classical neuralgic amyotrophy.",
+      "abstract": "Neuralgic amyotrophy (NA) is a rare multifocal inflammatory neuropathy typically presenting with acute shoulder or upper-limb pain followed by weakness and muscle atrophy. Peripheral nervous system manifestations of Lyme neuroborreliosis (LNB) may produce a similar clinical phenotype. We aimed to characterize reported NA-like presentations in the context of LNB based on an index case and a review of the literature. We followed the CARE guidelines for the case report. A literature search was performed in PubMed/MEDLINE, Google Scholar, Lens.org and Europe PMC. Clinical characteristics were summarized and compared exploratively with a historical cohort of idiopathic and hereditary NA. A 48-year-old man presented with acute right arm pain, weakness, and sensory disturbances following a throwing movement. Subsequent contralateral shoulder involvement resulted in a bilateral, multifocal neurological presentation resembling NA. Serological and cerebrospinal fluid findings raised suspicion of LNB, although the diagnostic criteria for definite LNB were not fulfilled. The patient experienced gradual clinical improvement following antibiotic treatment and physiotherapy. Including the index patient, 17 cases with NA-like presentations in the context of suspected or reported LNB were analyzed. An exploratory comparison with the historical NA cohort suggested a higher frequency of bilateral involvement and a greater proportion of favorable clinical outcomes, although the latter finding requires cautious interpretation. LNB should be considered as a potentially treatable differential diagnosis in patients presenting with an NA-like syndrome, particularly in the presence of bilateral involvement, constitutional symptoms, or relevant epidemiological exposure. Borrelia serology and, when indicated, CSF analysis may help identify an underlying infectious etiology.",
+      "authors": [
+        "Dimitriu MI",
+        "Freislederer F",
+        "Lanz C"
+      ],
+      "journal": "Frontiers in neurology",
+      "publicationDate": "12 11, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43246670/",
+      "pathogen": "lyme",
+      "pathogenColor": "#059669",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-29T14:04:30.132Z"
     },
     {
       "pmid": "43169923",
@@ -322,7 +368,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:57:10.010Z"
+      "fetchedAt": "2026-12-29T14:04:50.076Z"
     },
     {
       "pmid": "43236570",
@@ -345,7 +391,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:56:54.729Z"
+      "fetchedAt": "2026-12-29T14:04:32.777Z"
     },
     {
       "pmid": "43236199",
@@ -368,7 +414,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:56:55.359Z"
+      "fetchedAt": "2026-12-29T14:04:33.433Z"
     },
     {
       "pmid": "43160555",
@@ -391,30 +437,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:57:11.294Z"
-    },
-    {
-      "pmid": "43158472",
-      "title": "Current status and future outlook of zoonotic protozoal diseases in China.",
-      "abstract": "SUMMARYZoonotic protozoal diseases pose severe threats to global public health and the livestock industry. Characterized by high pathogenicity and rapid transmission, diseases such as toxoplasmosis, cryptosporidiosis, babesiosis, giardiasis, and leishmaniasis are spreading because of urbanization and expanding host niches. Although molecular and omics-based diagnostics have increased the sensitivity of parasite detection, effective eradication remains constrained by emerging drug resistance, challenges in vector control, and inadequate interdisciplinary cooperation. This review systematically summarizes the life history, epidemiology, pathogenic mechanisms, diagnostics, and treatment of these diseases in China. Furthermore, by exploring optimized strategies, this review aims to provide a theoretical basis and practical reference for the precise prevention and control of zoonotic protozoal diseases.",
-      "authors": [
-        "Su Z",
-        "Li Q",
-        "Zhang Y"
-      ],
-      "journal": "Clinical microbiology reviews",
-      "publicationDate": "Dec 09, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43158472/",
-      "pathogen": "babesia",
-      "pathogenColor": "#2563eb",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-28T14:57:12.543Z"
+      "fetchedAt": "2026-12-29T14:04:51.388Z"
     },
     {
       "pmid": "43225689",
@@ -437,7 +460,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:56:59.921Z"
+      "fetchedAt": "2026-12-29T14:04:37.666Z"
     },
     {
       "pmid": "43159630",
@@ -460,30 +483,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:57:04.807Z"
-    },
-    {
-      "pmid": "43159628",
-      "title": "Assessment of Health Status and Pathogen Prevalence in Free-Ranging Ocelot (Leopardus pardalis) and Bobcat (Lynx rufus) Populations of Southern Texas, USA, 2019-22.",
-      "abstract": "Recent studies of wild felid populations in southern Texas, USA, have shown genetic heterozygosity loss and inbreeding depression over time, increasing the risk of reduced immune fitness, which may increase susceptibility to pathogens and disease. Our objectives were to determine the disease status of free-ranging, sympatric ocelot (Leopardus pardalis) and bobcat (Lynx rufus) populations by evaluating pathogen presence from 1985-2022 and using complete blood counts and serum biochemical profiles as indicators of clinical health in individuals from 2019-22 and to provide baseline data for future population recovery efforts. Blood smear analysis, and serum and whole blood testing, for evidence of viral, vector-borne, and blood-borne pathogens were conducted on 80 felids (31 ocelots; 49 bobcats) spanning 35 yr (1985-86, 2010-12, and 2019-22). Ocelots were seropositive for feline immunodeficiency virus (FIV; 23%) and Toxoplasma gondii (42%); Hepatozoon spp. and Leishmania spp. (23 and 7%, respectively) were detected by PCR. Bobcats were seropositive for FIV (20%) and T. gondii (67%); Hepatozoon spp. (51%) and Trypanosoma cruzi (8%) were detected by PCR. No ocelots or bobcats were seropositive for feline leukemia virus or PCR-positive for Babesia, Rickettsia, or Anaplasma spp. Clinical signs of disease were not observed in any individual captured from 2019-22, suggesting subclinical infection, recovery from prior disease, or lack of disease susceptibility. Differences in clinicopathologic parameters were found in association with pathogen presence; however, these changes did not differ from clinically normal individuals and should be considered in the presence of clinical signs or pathogen detection. These findings provide a better understanding of the populations' general health and may assist wildlife managers in planning strategies that aid in reducing or preventing transmission of infectious agents to endangered populations or reintroduced individuals.",
-      "authors": [
-        "Reeves AM",
-        "Swanson WF",
-        "Campbell TA"
-      ],
-      "journal": "Journal of wildlife diseases",
-      "publicationDate": "Dec 04, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43159628/",
-      "pathogen": "babesia",
-      "pathogenColor": "#2563eb",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-28T14:57:11.920Z"
+      "fetchedAt": "2026-12-29T14:04:42.883Z"
     },
     {
       "pmid": "43244623",
@@ -506,7 +506,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:56:52.830Z"
+      "fetchedAt": "2026-12-29T14:04:30.801Z"
     },
     {
       "pmid": "43244616",
@@ -529,7 +529,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:57:06.872Z"
+      "fetchedAt": "2026-12-29T14:04:46.796Z"
     },
     {
       "pmid": "43239597",
@@ -552,7 +552,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:56:54.085Z"
+      "fetchedAt": "2026-12-29T14:04:32.123Z"
     },
     {
       "pmid": "43187110",
@@ -575,7 +575,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:57:08.755Z"
+      "fetchedAt": "2026-12-29T14:04:48.764Z"
     },
     {
       "pmid": "43163955",
@@ -598,7 +598,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:57:04.181Z"
+      "fetchedAt": "2026-12-29T14:04:42.233Z"
     },
     {
       "pmid": "43162137",
@@ -621,7 +621,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:57:10.641Z"
+      "fetchedAt": "2026-12-29T14:04:50.727Z"
     },
     {
       "pmid": "43187112",
@@ -644,7 +644,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:57:03.556Z"
+      "fetchedAt": "2026-12-29T14:04:41.576Z"
     },
     {
       "pmid": "43235197",
@@ -667,7 +667,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:56:56.616Z"
+      "fetchedAt": "2026-12-29T14:04:34.750Z"
     },
     {
       "pmid": "43214743",
@@ -690,7 +690,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-28T14:57:01.682Z"
+      "fetchedAt": "2026-12-29T14:04:39.606Z"
     }
   ]
 }
