@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:04:52.389Z",
+  "generatedAt": "2026-12-30T13:16:23.341Z",
   "totalPapers": 30,
   "papers": [
     {
@@ -23,7 +23,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:36.072Z"
+      "fetchedAt": "2026-12-30T13:16:08.410Z"
     },
     {
       "pmid": "43223633",
@@ -46,7 +46,7 @@
         "limitations": "AI summary unavailable.",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:38.945Z"
+      "fetchedAt": "2026-12-30T13:16:10.943Z"
     },
     {
       "pmid": "43243392",
@@ -69,7 +69,53 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:31.453Z"
+      "fetchedAt": "2026-12-30T13:16:04.045Z"
+    },
+    {
+      "pmid": "43254820",
+      "title": "Untitled",
+      "abstract": "Tick-borne pathogen surveillance in the United States relies predominantly on targeted molecular assays, including polymerase chain reaction (PCR) and amplicon-based next-generation sequencing, which constrain detection to predefined agents and preclude comprehensive characterization of tick-associated microbiomes. In this study, we report a nanopore metagenomics workflow employing Oxford Nanopore Technologies (ONT) adaptive sampling (NAS) for simultaneous pathogen detection and microbiome profiling in Ixodes scapularis ticks collected in Connecticut, with isolate-level genomic characterization evaluated in cultured Borrelia burgdorferi isolates. When compared with PCR testing, taxonomic classification in our blinded cohorts using our ONT-based approach achieved pathogen-specific precision of 0.909, 0.923, and 0.875 for Borrelia burgdorferi, Babesia microti, and Anaplasma phagocytophilum, respectively, with sensitivity metrics of 0.556, 0.546, and 0.875. Metagenomic profiling additionally revealed known I. scapularis endosymbionts, alongside diverse bacterial, fungal, and eukaryotic phyla. Quantitative validation using serially diluted cultured B. burgdorferi (strains A3/B31 and c162/297; 0-200 fmol) demonstrated significant dose-dependent read recovery (R2 = 0.799 and 0.796, respectively; p = 0.0012), uniform genome-wide coverage, and recovery of plasmid-content differences consistent with the published genotypes of the two isolates. Our results characterize the performance of ONT metagenomics with NAS in I. scapularis with high specificity for both prokaryotic and eukaryotic pathogens, moderate and depth-limited sensitivity, and concurrent recovery of microbiome and endosymbiont signal that targeted assays cannot provide. In its present configuration, the workflow is well-suited for research and discovery applications rather than as a replacement for targeted molecular testing in operational surveillance.",
+      "authors": [
+        "Wolujewicz P",
+        "Assi B",
+        "Khalil N"
+      ],
+      "journal": "Vector borne and zoonotic diseases (Larchmont, N.Y.)",
+      "publicationDate": "Dec 29, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43254820/",
+      "pathogen": "babesia",
+      "pathogenColor": "#2563eb",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-30T13:16:16.740Z"
+    },
+    {
+      "pmid": "43254370",
+      "title": "Surveillance for Apicomplexan Parasites and Canine Distemper Virus in Canada Lynx (Lynx canadensis) and Fishers (Pekania pennanti) in Maine, USA.",
+      "abstract": "Diseases of Canada lynx (Lynx canadensis) and fisher (Pekania pennanti) are understudied. Morbillivirus canis (canine distemper virus, CDV) is a concern because it can cause mortality directly or through immunosuppression and subsequent disease caused by apicomplexan parasites. Tissues from 62 lynx and 104 fishers collected from Maine, USA, between 2006 and 2021 were tested for apicomplexan parasites and CDV. Cytauxzoon, Babesia, and CDV were not detected, but three parasites were found in lynx (Hepatozoon sp. [59.7%], Sarcocystis sp. [11.3%], and Toxoplasma gondii [3.2%]) and two in fishers (Hepatozoon sp. [0.9%] and Cystoisospora sp. [17.3%]). Female fishers were less likely to have Cystoisospora sp. than males (P<0.0001), and female lynx were less likely to have Sarcocystis sp. detected than males (P=0.0025). Detection of Cystoisospora sp. in fishers further varied by county (P=0.0366). Sequences of cytochrome c oxidase subunit 1 (COI) and longer 18S rRNA gene targets were obtained to characterize the Hepatozoon, Cystoisospora, and Sarcocystis species. The fisher Cystoisospora sp. COI sequence was 99.6% similar to a Cystoisospora sp. from a Eurasian badger (Meles meles) and similar (98.9-99.0%) to other Cystoisospora spp., including Cystoisospora canis, Cystoisospora felis, Cystoisospora belli, and Cystoisospora timoni, indicating a potentially novel species. The lynx Hepatozoon sp. 18S rRNA gene sequence was 98% similar to Hepatozoon felis from a Hungarian wildcat, and the fisher Hepatozoon sp. was 99.7% similar to a Hepatozoon sp. from a Brazilian opossum. The Sarcocystis sp. 18S rRNA gene sequence was 99.61% similar to both Sarcocystis caninum from a dog and Sarcocystis arctica from a Spanish red fox. This study provides contemporary data on apicomplexan parasite diversity in lynx and fisher, some of which may pose risks during concurrent viral coinfections with pathogens such as CDV.",
+      "authors": [
+        "Heyward NA",
+        "Lattner SP",
+        "Mishin CM"
+      ],
+      "journal": "Journal of wildlife diseases",
+      "publicationDate": "Dec 29, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43254370/",
+      "pathogen": "babesia",
+      "pathogenColor": "#2563eb",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-30T13:16:17.362Z"
     },
     {
       "pmid": "43146260",
@@ -92,7 +138,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:43.536Z"
+      "fetchedAt": "2026-12-30T13:16:14.689Z"
     },
     {
       "pmid": "43245860",
@@ -115,7 +161,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:45.323Z"
+      "fetchedAt": "2026-12-30T13:16:17.988Z"
     },
     {
       "pmid": "43235579",
@@ -138,7 +184,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:34.090Z"
+      "fetchedAt": "2026-12-30T13:16:06.545Z"
     },
     {
       "pmid": "43227235",
@@ -161,7 +207,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:35.415Z"
+      "fetchedAt": "2026-12-30T13:16:07.787Z"
     },
     {
       "pmid": "43225572",
@@ -184,7 +230,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:38.444Z"
+      "fetchedAt": "2026-12-30T13:16:10.443Z"
     },
     {
       "pmid": "43233735",
@@ -207,7 +253,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:47.443Z"
+      "fetchedAt": "2026-12-30T13:16:19.851Z"
     },
     {
       "pmid": "43221652",
@@ -230,7 +276,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:48.095Z"
+      "fetchedAt": "2026-12-30T13:16:20.469Z"
     },
     {
       "pmid": "43244980",
@@ -253,7 +299,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:45.985Z"
+      "fetchedAt": "2026-12-30T13:16:18.614Z"
     },
     {
       "pmid": "43202828",
@@ -276,7 +322,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:40.264Z"
+      "fetchedAt": "2026-12-30T13:16:11.571Z"
     },
     {
       "pmid": "43192725",
@@ -288,7 +334,7 @@
         "Matt M"
       ],
       "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
-      "publicationDate": "Dec 15, 2026",
+      "publicationDate": "Dec 16, 2026",
       "articleType": "Case Reports",
       "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43192725/",
       "pathogen": "bartonella",
@@ -299,7 +345,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:40.924Z"
+      "fetchedAt": "2026-12-30T13:16:12.190Z"
     },
     {
       "pmid": "43186333",
@@ -322,7 +368,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:49.427Z"
+      "fetchedAt": "2026-12-30T13:16:21.715Z"
     },
     {
       "pmid": "43246670",
@@ -345,7 +391,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:30.132Z"
+      "fetchedAt": "2026-12-30T13:16:02.662Z"
     },
     {
       "pmid": "43169923",
@@ -368,7 +414,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:50.076Z"
+      "fetchedAt": "2026-12-30T13:16:22.340Z"
     },
     {
       "pmid": "43236570",
@@ -391,7 +437,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:32.777Z"
+      "fetchedAt": "2026-12-30T13:16:05.287Z"
     },
     {
       "pmid": "43236199",
@@ -414,30 +460,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:33.433Z"
-    },
-    {
-      "pmid": "43160555",
-      "title": "Azithromycin-based combination therapies against Babesia divergens: In vitro synergy evaluation and bioinformatic atom-pair fingerprint analysis.",
-      "abstract": "Babesia divergens is a significant apicomplexan parasite affecting cattle and representing a zoonotic concern. With current chemotherapy options facing limitations, there is a need to explore innovative combination therapies. This study evaluates azithromycin-based combinations against B. divergens and integrates atom-pair fingerprint bioinformatics to characterize structural diversity among potential partner drugs. Azithromycin inhibited parasite growth with an IC50 of 3.86&#x202f;&#xb1;&#x202f;0.38&#x202f;&#x3bc;M. In the post-treatment regrowth assay, no detectable parasite regrowth was observed at azithromycin concentrations of &#x2265;10&#x202f;&#x3bc;M under the experimental conditions. Strong synergism was observed between azithromycin and polydatin (&#x3a3;FIC&#x202f;=&#x202f;0.01-0.28), with the lowest &#x3a3;FIC at the M4 ratio; moderate synergy was observed with diminazene aceturate (&#x3a3;FIC&#x202f;=&#x202f;0.14-0.40). Interactions with FLLL32 were indifferent, whereas the M6 azithromycin-imidazo[1,2-a]pyridine condition reached the predefined antagonistic range (&#x3a3;FIC&#x202f;=&#x202f;2.29). Atom-pair fingerprint analysis showed low structural similarity among azithromycin, diminazene aceturate, and polydatin. These structural differences are consistent with, but do not by themselves establish, mechanistic complementarity. The findings provide an in vitro rationale for further preclinical evaluation of azithromycin-based combinations against B. divergens.",
-      "authors": [
-        "Rizk MA",
-        "Yongchang L",
-        "El-Sayed SAE"
-      ],
-      "journal": "Experimental parasitology",
-      "publicationDate": "Dec 09, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43160555/",
-      "pathogen": "babesia",
-      "pathogenColor": "#2563eb",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-29T14:04:51.388Z"
+      "fetchedAt": "2026-12-30T13:16:05.920Z"
     },
     {
       "pmid": "43225689",
@@ -460,7 +483,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:37.666Z"
+      "fetchedAt": "2026-12-30T13:16:09.825Z"
     },
     {
       "pmid": "43159630",
@@ -483,7 +506,30 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:42.883Z"
+      "fetchedAt": "2026-12-30T13:16:14.062Z"
+    },
+    {
+      "pmid": "43137525",
+      "title": "Beating-Heart Transplantation With Concomitant Zone 2 Arch Replacement.",
+      "abstract": "Heart transplantation with concomitant aortic surgery is rare, especially in the setting of redo cardiac surgery. A 51-year-old male patient with a history of type A aortic dissection repaired in 2018 with aortic root replacement, mechanical aortic valve replacement, and single-vessel coronary artery bypass graft with a vein graft to the right coronary artery, who presented with declining cardiac function in the setting of recent Bartonella infection and chronic residual aortic dissection, successfully underwent beating-heart transplantation and concomitant aortic arch replacement. This case presents a unique clinical challenge and a complex decision-making process involving the management of a patient with advanced heart failure, suspected Bartonella infection, extensive surgical history, and chronic aortic dissection. Heart transplantation with total arch reconstruction in the setting of prior type A repair is feasible in appropriately selected patients.",
+      "authors": [
+        "Mensah-Mamfo M",
+        "Prabhu NK",
+        "Keita MP"
+      ],
+      "journal": "JACC. Case reports",
+      "publicationDate": "Dec 03, 2026",
+      "articleType": "Case Reports",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43137525/",
+      "pathogen": "bartonella",
+      "pathogenColor": "#db2777",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-30T13:16:15.329Z"
     },
     {
       "pmid": "43244623",
@@ -506,7 +552,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:30.801Z"
+      "fetchedAt": "2026-12-30T13:16:03.314Z"
     },
     {
       "pmid": "43244616",
@@ -529,7 +575,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:46.796Z"
+      "fetchedAt": "2026-12-30T13:16:19.231Z"
     },
     {
       "pmid": "43239597",
@@ -552,7 +598,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:32.123Z"
+      "fetchedAt": "2026-12-30T13:16:04.666Z"
     },
     {
       "pmid": "43187110",
@@ -575,7 +621,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:48.764Z"
+      "fetchedAt": "2026-12-30T13:16:21.096Z"
     },
     {
       "pmid": "43163955",
@@ -598,30 +644,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:42.233Z"
-    },
-    {
-      "pmid": "43162137",
-      "title": "Hidden together: a secondary analysis of vector-borne pathogen co-detection in dogs and cats across Namibia.",
-      "abstract": "Vector-borne pathogens are a major cause of morbidity in companion animals in Namibia, and co-infections may complicate diagnosis. Data on within-animal pathogen co-detection and concurrent diagnostic-test findings in domestic dogs and cats in Namibia remain limited. This secondary analysis utilised data generated during two previously published multi-regional surveillance studies of free-roaming domestic dogs (n = 375) and cats (n = 280) from eight Namibian regions. Previously generated point-of-care antibody and antigen-test and quantitative real-time polymerase chain reaction (qPCR) results were analysed to characterise within-animal pathogen co-detection and concurrent diagnostic-test findings. Pairwise associations were evaluated using Fisher's exact test, with odds ratios and 95% confidence intervals reported where estimable. No adjustment for multiple comparisons was applied because the analyses were exploratory. Molecular co-detection was observed in dogs. Based on qPCR, 25.5% (26/102; 95% CI: 18.0%-34.7%) of Ehrlichia canis-positive dogs were also positive for Hepatozoon canis, while 42.9% (12/28; 95% CI: 26.5%-60.9%) and 35.7% (10/28; 95% CI: 20.7%-54.2%) of Babesia vogeli-positive dogs frequently showed co-detection with E. canis or H. canis, respectively. None of the canine pairwise associations were statistically significant, and the imprecise confidence intervals reflected the limited numbers of pathogen-positive animals. Serology revealed concurrent reactivity to Ehrlichia and Anaplasma species in 148/375 dogs (39.5%; 95% CI: 34.7%-44.5%), highlighting discordance between pathogen exposure and molecular pathogen detection. In cats, qPCR codetections were infrequent, but a significant association between H. canis detection and feline leukaemia virus antigen positivity was identified (OR: 0.43; 95% CI: 0.24-0.78; p = 0.005), although this exploratory association should be interpreted cautiously. Co-occurrence of rickettsial and protozoal pathogens was observed among sampled Namibian dogs and less frequently among cats. These descriptive, hypothesis-generating findings provide baseline information on within-animal pathogen co-occurrence in the sampled populations and support further investigation using adequately powered clinical and longitudinal studies.",
-      "authors": [
-        "de Villiers L",
-        "Schoeman JP",
-        "Molini U"
-      ],
-      "journal": "Journal of the South African Veterinary Association",
-      "publicationDate": "Nov 10, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43162137/",
-      "pathogen": "babesia",
-      "pathogenColor": "#2563eb",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-29T14:04:50.727Z"
+      "fetchedAt": "2026-12-30T13:16:13.427Z"
     },
     {
       "pmid": "43187112",
@@ -644,7 +667,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:41.576Z"
+      "fetchedAt": "2026-12-30T13:16:12.808Z"
     },
     {
       "pmid": "43235197",
@@ -667,30 +690,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-29T14:04:34.750Z"
-    },
-    {
-      "pmid": "43214743",
-      "title": "Untitled",
-      "abstract": "Phlebotomine sand fly taxonomy has been widely studied, often due to their role as vectors of various pathogens, including arboviruses, Leishmania spp. and Bartonella spp., which cause infections in both animals and humans. The objective of this research was to determine the morphological characteristics of various populations of Phlebotomus halepensis, Ph. kabulensis and Ph. salangensis collected in the southeastern region of Iran, using morphometric analysis of male sand fly features. Specimens were captured by sticky paper traps and preserved in 70% ethanol. They were mounted in Puri's medium on microscope slides. The sand flies were identified by examining them under a light microscope following valid morphological keys. The morphometric analysis of the specimens was done using a microscope aided by a micrometer. All measurements were recorded in millimeters (mm). Photographs and drawings of identifying characteristics of male specimens were taken. A total of 87 phlebotomine sand flies belonging to the subgenus Adlerius were caught in four counties of Sistan and Baluchistan Province, Iran. We report the presence of Adlerius in the counties: Iranshahr (Ph. kabulensis), Khash (Ph. halepensis, Ph. kabulensis and Ph. salangensis), Nikshahr (Ph. halepensis and Ph. kabulensis) and Zahedan (Ph. halepensis, Ph. kabulensis and Ph. salangensis). The morphometric characteristics of Ph. halepensis, Ph. kabulensis and Ph. salangensis are listed in detail in this article. More intensive investigations are required to find sand fly infections, their relative abundance and distribution; moreover, subsequent DNA molecular comparisons are needed to control them in Iran.",
-      "authors": [
-        "Kassiri H",
-        "Kasiri A",
-        "Lotfi M"
-      ],
-      "journal": "Journal of arthropod-borne diseases",
-      "publicationDate": "Sep 30, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43214743/",
-      "pathogen": "bartonella",
-      "pathogenColor": "#db2777",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-29T14:04:39.606Z"
+      "fetchedAt": "2026-12-30T13:16:07.160Z"
     }
   ]
 }
