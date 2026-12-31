@@ -1,30 +1,7 @@
 {
-  "generatedAt": "2026-12-30T13:16:23.341Z",
+  "generatedAt": "2026-12-31T13:34:18.237Z",
   "totalPapers": 30,
   "papers": [
-    {
-      "pmid": "43225124",
-      "title": "Cognitive correlates of IFN-&#x3b1; activity in post-treatment Lyme disease syndrome.",
-      "abstract": "Persistent cognitive difficulties are among the most debilitating features of infection-associated chronic illness (IACI), including post-treatment Lyme disease syndrome (PTLDS). Recent evidence points to immune dysregulation, including increased levels of interferon-alpha (IFN-&#x3b1;) and autoantibodies, as a potential contributor to such symptoms. However, the relationship between the reported immunologic abnormalities and cognitive function has not been directly examined. We investigated whether IFN-&#x3b1; activity and anti-neural antibody autoreactivity, immune markers previously shown to be elevated in PTLDS relative to controls, correlate with objective cognitive performance. Data were analyzed from 18 patients with a history of Lyme disease and objective memory impairment. Serum IFN-&#x3b1; activity was measured by expression of interferon-inducible genes (IFI44, IFIT1) using a functional cell-based reporter assay and quantitative real-time PCR, and anti-neural antibody reactivity was measured by an immunoassay. Cognitive functioning was assessed using standardized objective measures across six domains. Higher IFN-&#x3b1; activity showed associations with poorer overall cognitive performance and worse verbal and visuospatial memory. Total anti-neural antibody reactivity did not show a significant relationship with cognitive performance. These findings provide preliminary evidence that activation of IFN-&#x3b1;-related pathways may be linked to cognitive dysfunction in PTLDS, consistent with the neurocognitive effects of IFN-&#x3b1; observed in other conditions. Larger, mechanistic studies are warranted to clarify the role of IFN-&#x3b1; in post-infectious cognitive symptoms and to evaluate its utility as a biomarker or therapeutic target in IACI.",
-      "authors": [
-        "Kuvaldina M",
-        "Keilp J",
-        "Crow MK"
-      ],
-      "journal": "Brain, behavior, & immunity - health",
-      "publicationDate": "Feb 09, 2027",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43225124/",
-      "pathogen": "lyme",
-      "pathogenColor": "#059669",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-30T13:16:08.410Z"
-    },
     {
       "pmid": "43223633",
       "title": "[Preauricular lymphadenopathy].",
@@ -46,7 +23,7 @@
         "limitations": "AI summary unavailable.",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:10.943Z"
+      "fetchedAt": "2026-12-31T13:34:07.827Z"
     },
     {
       "pmid": "43243392",
@@ -69,7 +46,99 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:04.045Z"
+      "fetchedAt": "2026-12-31T13:33:59.772Z"
+    },
+    {
+      "pmid": "43259386",
+      "title": "Prevention and Early Management of Lyme Disease in the United States.",
+      "abstract": "Lyme disease is the most common vector-borne disease in the United States, with approximately 476,000 people diagnosed and treated each year. Most Lyme-associated morbidity is preventable through timely, evidence-based management after an embedded tick is found. Prompt removal with fine-tipped tweezers is the most effective preventive step because Borrelia burgdorferi transmission risk rises with attachment duration and becomes substantial after &#x223c;36 h. Single-dose doxycycline prophylaxis, given within 72 h of removal, is warranted only for high-risk bites meeting all three criteria: an identified Ixodes vector, exposure in a highly endemic area, and attachment for at least 36 h. Bites not meeting these criteria are monitored for 30 days. Early Lyme disease presenting as erythema migrans is diagnosed clinically in endemic areas and treated with doxycycline 100 mg twice daily for 10 days, or amoxicillin or cefuroxime axetil for 14 days, with randomized evidence supporting the shortest effective course. Disseminated manifestations, including Lyme arthritis, neuroborreliosis, and carditis, generally respond well to guideline-directed antibiotic therapy, with parenteral ceftriaxone reserved for selected indications. Persistent nonspecific symptoms after treatment do not improve with prolonged or repeated antibiotics. Natural compounds demonstrate promising in vitro activity against persistent B. burgdorferi forms but need clinical study. Prevention additionally relies on protective clothing, tick checks, and repellents; among plant-based options, oil of lemon eucalyptus and clove, cinnamon, thyme, and cedarwood oils have the strongest tick-specific evidence. Consistent, criteria-based application of existing high-quality evidence offers the greatest opportunity to reduce Lyme-associated morbidity.",
+      "authors": [
+        "Hulscher N",
+        "Thorp JA",
+        "Pinsky D"
+      ],
+      "journal": "Vector borne and zoonotic diseases (Larchmont, N.Y.)",
+      "publicationDate": "Dec 30, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43259386/",
+      "pathogen": "lyme",
+      "pathogenColor": "#059669",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-31T13:33:56.562Z"
+    },
+    {
+      "pmid": "43258429",
+      "title": "Genome characterization and comparative genomics of Borrelia yangtzensis from South Korea.",
+      "abstract": "Borrelia yangtzensis is an emerging tick-borne pathogen in East Asia with an expanding geographic distribution and documented cases of human infection. Whole-genome sequences from South Korea remain scarce, which limits comparative analysis of regional strains. Here, we report the genome assembly of B. yangtzensis strain KZ-Bo4, isolated from an Ixodes larva collected during wild rodent surveillance in South Korea. The assembly comprises a 921,089-bp linear chromosome and 13 plasmid sequences, and its eight-locus MLST profile matches ST1232. While the chromosomal backbone is conserved relative to Japanese reference strains, plasmid inventories and architectures vary substantially. Comparative analysis of KZ-Bo4, CW61, and Miyako4E3 identified 894 shared gene clusters and 310 clusters detected only in KZ-Bo4 within this three-strain panel. Strain KZ-Bo4 carries a 61.7-kb linear plasmid, designated lp32-5+7, containing both cp32-5-like and cp32-7-like partition loci, as well as the composite plasmid cp32-28-4 shared with Miyako4E3. Two distinct candidate Vmp-like sequence E (vlsE) loci with adjacent silent cassette arrays were recovered on lp28-8 and lp28-13 contigs and supported by long-read spanning alignments and locus-specific DNA PCR. Under standard in vitro culture conditions at passage 4, RT-PCR detected transcription of the lp28-8 vlsE locus, whereas the lp28-13 vlsE transcript was not detected. In addition, the predicted lp28-13 VlsE sequence contains an RDDR motif within the region aligned to invariable region 6 (IR6). Together, this genome provides a South Korean reference for investigating plasmid plasticity, gene content, and vlsE diversity in B. yangtzensis.",
+      "authors": [
+        "Hwang S",
+        "Kim MS",
+        "Lee M"
+      ],
+      "journal": "Ticks and tick-borne diseases",
+      "publicationDate": "Dec 30, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43258429/",
+      "pathogen": "lyme",
+      "pathogenColor": "#059669",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-31T13:33:57.202Z"
+    },
+    {
+      "pmid": "43259361",
+      "title": "Untitled",
+      "abstract": "Bartonella grahamii is a rodent-associated Bartonella species that has been implicated in a limited number of human infections. Given limited genome-resolved data from South Korea, we explored phylogenomic relationships, putative virulence-associated genes, antimicrobial susceptibility, and annotation-based antimicrobial resistance (AMR) candidates in Gwangju isolates. Small mammals were captured in Gwangju, South Korea, and B. grahamii was isolated from spleen tissues of Apodemus agrarius. Whole-genome sequencing was performed on six isolates using PacBio HiFi technology. We conducted core-genome phylogenetic analysis, Virulence Factor Database (VFDB)-based screening for putative virulence-associated homologues, phenotypic antimicrobial susceptibility testing (AST), and annotation-based screening of putative AMR-associated candidates. B. grahamii was isolated from 22/58 small mammals (37.9%), all A. agrarius (22/54, 40.7%). The six Gwangju isolates grouped with reference to B. grahamii genomes. VFDB-based screening detected homologues of acpXL, bepA-C, VirB/VirD4-type IV secretion system components, and Trw-associated loci, while isolate-specific differences among individual Trw paralogs were not interpreted without locus-level validation. Minimum inhibitory concentration testing showed a range of susceptibility patterns across the 16 antimicrobial agents examined; because validated B. grahamii-specific clinical breakpoints or epidemiological cut-off values are unavailable, these findings were interpreted descriptively rather than as categorical resistance or multidrug resistance. Annotation-based screening identified shared efflux-related annotations, closely related transporter annotations assigned under different labels, and conserved GyrA 91 Ala and ParC 89 Ala residues among the six sequenced isolates; these observations were considered hypothesis-generating rather than evidence of resistance mechanisms. These findings provide an initial local genomic and antimicrobial susceptibility dataset for B. grahamii isolates recovered from Apodemus agrarius in Gwangju, South Korea. The observed phylogenomic relationships, virulence-associated gene profiles, and antimicrobial susceptibility patterns should be interpreted within the limited geographic and genomic sampling of this study and warrant further investigation using broader sampling and additional genomic, phenotypic, and functional analyses.",
+      "authors": [
+        "Lee CD",
+        "Lee G",
+        "Choi J"
+      ],
+      "journal": "Vector borne and zoonotic diseases (Larchmont, N.Y.)",
+      "publicationDate": "Dec 30, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43259361/",
+      "pathogen": "bartonella",
+      "pathogenColor": "#db2777",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-31T13:34:04.081Z"
+    },
+    {
+      "pmid": "43259137",
+      "title": "Exploring Potential Pathogen Spillover From Extant and Extirpated Mammals in an Island System.",
+      "abstract": "Island systems are prone to invasion and this can lead extinction of local species through competitive interactions, but invasive species may also bring parasites and pathogens that impact native hosts. Our goal was to explore the possibility of spillover of bacterial pathogens associated with introduced rodent species (i.e., Rattus rattus) into native rodent species as well as to test for novel pathogen-host associations among endemic species. We sampled Gambel's deermice (Peromyscus gambelii) on seven of the eight California Channel Islands, which vary in terms of invasion history and biogeographic context, for bacteria in the genus Bartonella, a diverse group of mammalian pathogens that tend to show strong species-specific associations. We found significant variation in Bartonella infection prevalence among islands, with more isolated islands having fewer infected mice. Moreover, we detected rodent-associated Bartonella species on all islands where mice were infected, as well as two carnivore-associated species (B. rochalimae and B. vinsonii subsp. berkhoffii) on islands where native foxes are present and where they are absent. These findings suggest that Bartonella spillover among native mammalian species on these islands has resulted in atypical pathogen-host associations but that there has not been widespread establishment of pathogens associated with introduced non-native mammalian hosts. We did not find evidence that rat-associated Bartonella persisted in native mammalian species following eradication of non-native rats from islands where they previously occurred, nor did we detect rat-associated Bartonella on islands where rats still occur.",
+      "authors": [
+        "Forrey E",
+        "Orrock JL",
+        "Sato S"
+      ],
+      "journal": "Zoonoses and public health",
+      "publicationDate": "Dec 30, 2026",
+      "articleType": "Journal Article",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43259137/",
+      "pathogen": "bartonella",
+      "pathogenColor": "#db2777",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-31T13:34:04.729Z"
     },
     {
       "pmid": "43254820",
@@ -92,7 +161,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:16.740Z"
+      "fetchedAt": "2026-12-31T13:34:11.410Z"
     },
     {
       "pmid": "43254370",
@@ -115,30 +184,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:17.362Z"
-    },
-    {
-      "pmid": "43146260",
-      "title": "Untitled",
-      "abstract": "Bat flies are specialized hematophagous ectoparasites and putative vectors of bat-associated microorganisms. In the streblid genus Ascodipteron, reproductive females become subcutaneously embedded neosomes, but the microbial consequences of this transition remain unclear. We surveyed bats and bat flies at six sites in Yunnan, China, during July and August in 2024-2026. Bat flies were identified morphologically and using COI sequences, and 80 DNA samples underwent targeted screening for bacterial and protozoan taxa. Bacterial communities were compared between 21 mobile adults and 22 neosomes of Ascodipteron guoliangi using 16S rRNA gene sequencing across two batches. Of 195 bats examined, 93 were parasitized (47.7%), yielding 128 bat flies, including four identified streblid species. A. guoliangi was the dominant species, accounting for 64.1% of all flies collected. Wolbachia, Rickettsia and Bartonella were detected in 48.8%, 15.0% and 7.5% of samples, respectively. Wolbachia occurred in both forms of A. guoliangi and A. sanmingense, whereas confirmed Rickettsia and Bartonella detections were restricted to mobile adult A. guoliangi samples. Wolbachia dominated neosome bacterial profiles in both batches, accounting for 83.5-99.9% of relative abundance in Batch 1 and 96.5% to approximately 100% in Batch 2. Mobile adults had higher richness and Shannon diversity in Batch 2, but neither index differed significantly between forms in Batch 1. Form-by-batch interactions were significant for Shannon diversity and community composition, but not richness. The community difference in Batch 2 was accompanied by greater dispersion among mobile adults. These findings characterize bacterial detection patterns in Yunnan bat flies and identify Wolbachia dominance in neosomes as a consistent feature across batches, while broader differences between adult forms varied with sequencing batch.",
-      "authors": [
-        "Deng Y",
-        "Xiang R",
-        "An G"
-      ],
-      "journal": "One health (Amsterdam, Netherlands)",
-      "publicationDate": "Dec 26, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43146260/",
-      "pathogen": "bartonella",
-      "pathogenColor": "#db2777",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-30T13:16:14.689Z"
+      "fetchedAt": "2026-12-31T13:34:12.060Z"
     },
     {
       "pmid": "43245860",
@@ -161,7 +207,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:17.988Z"
+      "fetchedAt": "2026-12-31T13:34:12.701Z"
     },
     {
       "pmid": "43235579",
@@ -184,30 +230,30 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:06.545Z"
+      "fetchedAt": "2026-12-31T13:34:02.361Z"
     },
     {
-      "pmid": "43227235",
-      "title": "Borrelia burgdorferi bb0164 encodes a Na+/Ca2+ antiporter homolog with a novel role in Mn2+ homeostasis and infectivity.",
-      "abstract": "Borrelia burgdorferi, the Lyme disease causative agent, relies on trace metals for motility, growth, and virulence in the absence of metal transport homologues encoded in the genome. Previous studies characterized borrelial metal transporter (bmtA) as a manganese (Mn) transporter and speculated that it is the sole Mn transporter. An oxidative stress transposon library screen identified bb0164, annotated as a calcium/sodium antiporter, as having a putative metal binding domain. The transposon mutant lost the ability to internalize Mn suggesting B. burgdorferi is using a non-canonical protein for metal transport. In this study, a bb0164 deletion and complement were generated in B. burgdorferi 5A4-NP1 to evaluate for trace metal transport, virulence regulation, resistance to oxidative stress, and infectivity. Our data demonstrated that the loss of bb0164 resulted in a significant reduction in internalized Mn, increased sensitivity to oxidative stress, dysregulation of the BosR-RpoS virulence pathway, and a loss of infectivity in mice. The loss of bb0164 resulted in elevated rpoS, ospC, and dbpA expression and production, while bosR was not altered transcriptionally or post-transcriptionally. B. burgdorferi grown in chelated complete BSK-II media showed a similar sensitivity to oxidative stress and virulence dysregulation as the bb0164 mutant. These phenotypes were rescued by exogenous Mn and Zn without influencing the expression levels of bb0164 or bmtA. AlphaFold models of BB0164 were structurally divergent from the canonical bacterial Mn transporter, Bacillus subtilis MntH and B. burgdorferi BmtA, but shared high similarity with a calcium/cation antiporter superfamily member. Together, this study evaluated the contribution of BB0164 to intracellular Mn levels in B. burgdorferi and mammalian infectivity. BB0164 likely supports metal homeostasis along with bmtA. More broadly, B. burgdorferi uses unique and uncharacterized mechanisms for metal homeostasis that supports physiology and pathogenesis of the spirochete during mammalian infection.",
+      "pmid": "43257769",
+      "title": "FDG PET/CT as the Treatment Endpoint in Disseminated Cat-scratch Disease Mimicking Malignancy in a Child.",
+      "abstract": "Cat-scratch disease (CSD), caused by Bartonella henselae, is usually self-limiting but can disseminate and mimic malignancy. We present a 6-year-old boy with 4 months of fever, abdominal pain, and chest-wall swelling, in whom ultrasound-detected hepatic lesions raised suspicion of malignancy. Staging FDG PET/CT showed internal mammary, anterior diaphragmatic, and abdominal nodal disease, anterior chest-wall soft-tissue thickening, multiple hepatic lesions, and lytic skeletal lesions. Liver biopsy revealed necrotizing epithelioid granulomas, and Bartonella serology was positive. Following antibiotic therapy, follow-up FDG PET/CT demonstrated complete metabolic response, illustrating PET's dual role in diagnosing and monitoring response in disseminated CSD.",
       "authors": [
-        "Gafford-Gaby D",
-        "Stone BL",
-        "Ante VM"
+        "Murugan AA",
+        "Sanjith LS",
+        "Arora P"
       ],
-      "journal": "PLoS pathogens",
-      "publicationDate": "Dec 22, 2026",
+      "journal": "Clinical nuclear medicine",
+      "publicationDate": "Dec 23, 2026",
       "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43227235/",
-      "pathogen": "lyme",
-      "pathogenColor": "#059669",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43257769/",
+      "pathogen": "bartonella",
+      "pathogenColor": "#db2777",
       "aiSummary": {
         "whatTheyFound": "",
         "whyItMatters": "",
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:07.787Z"
+      "fetchedAt": "2026-12-31T13:34:05.376Z"
     },
     {
       "pmid": "43225572",
@@ -230,7 +276,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:10.443Z"
+      "fetchedAt": "2026-12-31T13:34:07.327Z"
     },
     {
       "pmid": "43233735",
@@ -253,7 +299,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:19.851Z"
+      "fetchedAt": "2026-12-31T13:34:14.637Z"
     },
     {
       "pmid": "43221652",
@@ -276,7 +322,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:20.469Z"
+      "fetchedAt": "2026-12-31T13:34:15.282Z"
     },
     {
       "pmid": "43244980",
@@ -299,7 +345,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:18.614Z"
+      "fetchedAt": "2026-12-31T13:34:13.345Z"
     },
     {
       "pmid": "43202828",
@@ -322,7 +368,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:11.571Z"
+      "fetchedAt": "2026-12-31T13:34:08.478Z"
     },
     {
       "pmid": "43192725",
@@ -345,7 +391,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:12.190Z"
+      "fetchedAt": "2026-12-31T13:34:09.124Z"
     },
     {
       "pmid": "43186333",
@@ -368,7 +414,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:21.715Z"
+      "fetchedAt": "2026-12-31T13:34:16.577Z"
     },
     {
       "pmid": "43246670",
@@ -391,7 +437,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:02.662Z"
+      "fetchedAt": "2026-12-31T13:33:58.490Z"
     },
     {
       "pmid": "43169923",
@@ -414,7 +460,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:22.340Z"
+      "fetchedAt": "2026-12-31T13:34:17.237Z"
     },
     {
       "pmid": "43236570",
@@ -437,7 +483,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:05.287Z"
+      "fetchedAt": "2026-12-31T13:34:01.071Z"
     },
     {
       "pmid": "43236199",
@@ -460,7 +506,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:05.920Z"
+      "fetchedAt": "2026-12-31T13:34:01.722Z"
     },
     {
       "pmid": "43225689",
@@ -483,53 +529,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:09.825Z"
-    },
-    {
-      "pmid": "43159630",
-      "title": "A Molecular Survey of Vector-Borne Pathogens in Eurasian Lynx (Lynx lynx) and European Wildcats (Felis silvestris) in Poland, 2016-24.",
-      "abstract": "Carnivorans are increasingly recognized as hosts of vector-borne pathogens (VBPs), yet little is known of these relationships, particularly among European felids in Poland, due to their relative rarity. The aim of this study was to determine the presence of VBPs in a sample of 19 Eurasian lynx (Lynx lynx) and five European wildcats (Felis silvestris) from Eastern Poland using conventional PCR and real-time PCR. The analyses confirmed the presence of DNA from Hepatozoon spp. (62.5%, including Hepatozoon felis and Hepatozoon silvestris), Anaplasma phagocytophilum (45.8%), Cytauxzoon europaeus (12.5%), Bartonella henselae (8.3%), and hemoplasmas (79.2%, including Mycoplasma haemofelis/haemocanis, Candidatus Mycoplasma haematominutum, and Candidatus Mycoplasma turicensis). Additionally, nanopore sequencing detected multiple protozoan, bacterial, and fungal taxa, predominantly H. felis (20.8%) and H. silvestris (8.3%), together with small numbers of other pathogens. Our findings underscore the role of wild felids as ecological sentinels and potential contributors to pathogen circulation at the wildlife interface.",
-      "authors": [
-        "Didkowska A",
-        "Mu&#xf1;oz-Hern&#xe1;ndez C",
-        "Ko&#x142;odziej-Soboci&#x144;ska M"
-      ],
-      "journal": "Journal of wildlife diseases",
-      "publicationDate": "Dec 07, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43159630/",
-      "pathogen": "bartonella",
-      "pathogenColor": "#db2777",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-30T13:16:14.062Z"
-    },
-    {
-      "pmid": "43137525",
-      "title": "Beating-Heart Transplantation With Concomitant Zone 2 Arch Replacement.",
-      "abstract": "Heart transplantation with concomitant aortic surgery is rare, especially in the setting of redo cardiac surgery. A 51-year-old male patient with a history of type A aortic dissection repaired in 2018 with aortic root replacement, mechanical aortic valve replacement, and single-vessel coronary artery bypass graft with a vein graft to the right coronary artery, who presented with declining cardiac function in the setting of recent Bartonella infection and chronic residual aortic dissection, successfully underwent beating-heart transplantation and concomitant aortic arch replacement. This case presents a unique clinical challenge and a complex decision-making process involving the management of a patient with advanced heart failure, suspected Bartonella infection, extensive surgical history, and chronic aortic dissection. Heart transplantation with total arch reconstruction in the setting of prior type A repair is feasible in appropriately selected patients.",
-      "authors": [
-        "Mensah-Mamfo M",
-        "Prabhu NK",
-        "Keita MP"
-      ],
-      "journal": "JACC. Case reports",
-      "publicationDate": "Dec 03, 2026",
-      "articleType": "Case Reports",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43137525/",
-      "pathogen": "bartonella",
-      "pathogenColor": "#db2777",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-30T13:16:15.329Z"
+      "fetchedAt": "2026-12-31T13:34:06.675Z"
     },
     {
       "pmid": "43244623",
@@ -552,7 +552,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:03.314Z"
+      "fetchedAt": "2026-12-31T13:33:59.133Z"
     },
     {
       "pmid": "43244616",
@@ -575,7 +575,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:19.231Z"
+      "fetchedAt": "2026-12-31T13:34:13.990Z"
     },
     {
       "pmid": "43239597",
@@ -598,7 +598,29 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:04.666Z"
+      "fetchedAt": "2026-12-31T13:34:00.429Z"
+    },
+    {
+      "pmid": "43256369",
+      "title": "Lyme Carditis Presenting With Fluctuating Atrioventricular Block in a Young Woman: A Case Report.",
+      "abstract": "Lyme carditis is an early disseminated manifestation of Lyme disease that most often presents as atrioventricular (AV) block and usually resolves with antibiotic therapy. We report a 38-year-old woman from a Lyme-endemic region who presented in July with chest pain, palpitations, headache, dizziness, and presyncope after approximately two weeks of fever and right hip pain. She did not recall a tick bite but reported a bite mark on the right lower extremity; no erythema migrans was noted. The admission electrocardiogram (ECG) showed sinus tachycardia with a normal PR interval. Subsequent telemetry demonstrated marked first-degree AV block, with a PR interval of 512 ms, followed by progression to second-degree AV block. Borrelia burgdorferi IgM and IgG Western blots were positive by the Centers for Disease Control and Prevention (CDC) criteria, cardiac enzymes were negative, and echocardiography showed preserved left ventricular function without pericardial effusion. Although doxycycline is not absolutely contraindicated during breastfeeding, intravenous ceftriaxone was chosen based on patient and clinical preference and administered under continuous cardiac monitoring. Temporary pacing was available but was not required, and no permanent pacemaker was implanted. On hospital day 4, a pre-discharge exercise test showed 1:1 AV conduction without recurrence of second-degree AV block or ischemia, and she was discharged to complete a 14-day course of intravenous ceftriaxone at home. Three days after discharge, she was clinically improved, and the ECG showed sinus rhythm at 68 beats per minute, with a PR interval of 300 ms, indicating improved but persistent first-degree AV block. This case highlights rapidly fluctuating AV conduction in Lyme carditis and the importance of individualized management and continued ECG surveillance.",
+      "authors": [
+        "Khair R",
+        "Keshri SK"
+      ],
+      "journal": "Cureus",
+      "publicationDate": "Nov 28, 2026",
+      "articleType": "Case Reports",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43256369/",
+      "pathogen": "lyme",
+      "pathogenColor": "#059669",
+      "aiSummary": {
+        "whatTheyFound": "",
+        "whyItMatters": "",
+        "limitations": "",
+        "raw": ""
+      },
+      "fetchedAt": "2026-12-31T13:33:57.850Z"
     },
     {
       "pmid": "43187110",
@@ -621,21 +643,21 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:21.096Z"
+      "fetchedAt": "2026-12-31T13:34:15.926Z"
     },
     {
-      "pmid": "43163955",
-      "title": "Cat scratch disease.",
-      "abstract": "Cat scratch disease (CSD) is a globally distributed zoonotic infection primarily caused by Bartonella henselae, although other Bartonella species may also be implicated. Domestic cats represent the main reservoir, and transmission to humans typically occurs through scratches or bites, with the cat flea (Ctenocephalides felis) also potentially contributing to bacterial spread among animals. With the increasing number of individuals living in close contact with pets, awareness of the clinical manifestations of CSD has become increasingly important for healthcare providers. Ocular involvement is a relatively frequent complication. The most common ophthalmic manifestations include Parinaud's oculoglandular syndrome, neuroretinitis, and retinochoroiditis, although a wide spectrum of other ocular presentations has been reported. Diagnosis is primarily based on a history of cat exposure combined with serological detection of immunoglobulin G antibodies against B. henselae. In seronegative cases with strong clinical suspicion, polymerase chain reaction may provide diagnostic support. Multimodal imaging techniques, including fundus autofluorescence, fluorescein and indocyanine green angiography, optical coherence tomography (OCT), and OCT angiography, are valuable tools for both diagnosis and follow-up of ocular involvement. CSD is typically a self-limited infection and does not require antibiotic therapy in most cases. When treatment is indicated, doxycycline is among the most commonly used agents. This review summarizes current evidence regarding the epidemiology, systemic and ocular manifestations, diagnostic approaches, management, and prognosis of bartonellosis, aiming to provide a practical reference for ophthalmologists in clinical practice.",
+      "pmid": "43257127",
+      "title": "Bartonella henselae Detected in an Upper-Arm Abscess During a Recent COVID-19 Illness: A Case Report.",
+      "abstract": "A 54-year-old man was admitted on January 31, 2023, with a one-month history of a left upper-arm lesion that worsened during a reported coronavirus disease 2019 (COVID-19) illness, accompanied by fever and respiratory symptoms. Chest computed tomography (CT) showed bilateral pulmonary abnormalities and pleural effusions; elbow magnetic resonance imaging demonstrated a subcutaneous abscess. Metagenomic next-generation sequencing (mNGS) of operative tissue collected on February 1 detected Bartonella henselae DNA (99 species-specific reads; laboratory-reported identification confidence, 99%). Histopathology showed acute and chronic inflammation, and HIV testing was negative. Conventional culture results and independent Bartonella serological or targeted polymerase chain reaction results could not be verified. Management comprised debridement, pedicled flap repair, pleural drainage, and doxycycline plus azithromycin. Oral treatment was recommended for two further weeks after discharge; the total administered course could not be reconstructed. Inflammatory markers normalized, and wound healing and respiratory recovery were documented at follow-up two weeks after discharge. Because the earlier lesion was not tested, reactivation cannot be distinguished from newly acquired infection. Neither the concurrent COVID-19 illness nor the pleural effusions can be causally attributed to Bartonella from these observations.",
       "authors": [
-        "Carvalho &#xc9;M",
-        "Biancardi AL",
-        "Curi ALL"
+        "Dong Y",
+        "Alhaskawi A",
+        "Zou X"
       ],
-      "journal": "Saudi journal of ophthalmology : official journal of the Saudi Ophthalmological Society",
-      "publicationDate": "11 26, 2026",
+      "journal": "Journal of visualized experiments : JoVE",
+      "publicationDate": "Nov 27, 2026",
       "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43163955/",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43257127/",
       "pathogen": "bartonella",
       "pathogenColor": "#db2777",
       "aiSummary": {
@@ -644,7 +666,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:13.427Z"
+      "fetchedAt": "2026-12-31T13:34:06.024Z"
     },
     {
       "pmid": "43187112",
@@ -667,30 +689,7 @@
         "limitations": "",
         "raw": ""
       },
-      "fetchedAt": "2026-12-30T13:16:12.808Z"
-    },
-    {
-      "pmid": "43235197",
-      "title": "Predicting the distribution of 16 tick species in Japan and its association with the occurrence of tick-borne diseases.",
-      "abstract": "Tick-borne diseases are a significant public health threat. Since the infection risk is directly associated with spatial variations of vector ticks, comprehensive data on their distributions are crucial for disease preparedness. Nevertheless, the difficulty of conducting field surveys over large geographical regions often restricts tick distribution data to localized areas. To overcome this limitation, we combined a nationwide tick survey and species distribution modeling to comprehensively map the potential distribution of ticks in the Japanese archipelago. Ticks were collected by the flagging method at 1,018 sites across 38 prefectures in Japan from 2013 to 2025. The potential suitable habitats of each species were predicted at a 1&#xa0;km resolution by the maximum entropy method, using climatic, topographic, and landscape variables. The predicted probabilities were converted to proportions of predicted presence grids at the prefectural level and used in regression analyses to examine whether the distribution of each tick species can explain the occurrence of five notifiable tick-borne diseases in Japan. A total of 22,416 ticks were collected, and the distributions of 16 tick species were predicted across Japan with robust model performance. The predicted suitable habitats exhibited diverse interspecific variations, including both latitudinal and elevational gradients. Among the variables considered, snow depth was identified as a fundamental determinant of tick distributions, yielding the highest percentage contribution for six species. The regression analyses demonstrated significant correlations between the predicted area occupancy of suspected vector tick species and the reported number of each tick-borne disease. Notably, the distributions of Ixodes pavlovskyi and Ixodes persulcatus aligned closely with the occurrence of diseases with a northern distribution such as Lyme disease. In contrast, Haemaphysalis flava was the primary and secondary contributor to model performance for the diseases with a southern distribution (Japanese spotted fever and severe fever with thrombocytopenia syndrome, respectively). These correlated species are known vectors of their corresponding diseases. This study established the first comprehensive distribution models for 16 tick species in Japan. The maps provided by this study, offering a nationwide overview of tick distributions, serve as basic information for anticipating the occurrence of tick-borne diseases in this region.",
-      "authors": [
-        "Ito M",
-        "Ohari Y",
-        "Ohsugi Y"
-      ],
-      "journal": "Parasites & vectors",
-      "publicationDate": "Oct 06, 2026",
-      "articleType": "Journal Article",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43235197/",
-      "pathogen": "lyme",
-      "pathogenColor": "#059669",
-      "aiSummary": {
-        "whatTheyFound": "",
-        "whyItMatters": "",
-        "limitations": "",
-        "raw": ""
-      },
-      "fetchedAt": "2026-12-30T13:16:07.160Z"
+      "fetchedAt": "2026-12-31T13:34:09.765Z"
     }
   ]
 }
